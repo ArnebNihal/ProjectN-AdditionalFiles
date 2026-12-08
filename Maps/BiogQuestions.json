@@ -1,0 +1,3778 @@
+[
+    {
+        "QuestType": 0,
+        "Question": [
+            "As a child, your nickname was ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Rabbit"
+                ],
+                "BiogText": [
+                    [
+                        "jumping"
+                    ],
+                    [
+                        "jump so high"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "3*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Guppy"
+                ],
+                "BiogText": [
+                    [
+                        "swimming"                        
+                    ],
+                    [
+                        "swim like a fish"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "17*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Quicksilver"
+                ],
+                "BiogText": [
+                    [
+                        "racing"
+                    ],
+                    [
+                        "run swiftly"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "21*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Scrapper"
+                ],
+                "BiogText": [
+                    [
+                        "fighting"
+                    ],
+                    [
+                        "fight like an adult"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "30*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Monkey"
+                ],
+                "BiogText": [
+                    [
+                        "climbing"
+                    ],
+                    [
+                        "climb anything"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "18*+3"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "You were an active child,$___ than anyone*else your age."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "faster"
+                ],
+                "BiogText": [
+                    [
+                        "racing",
+                        "running"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "21*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "sneakier"
+                ],
+                "BiogText": [
+                    [
+                        "stealth",
+                        "concealment"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "16*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a better climber"
+                ],
+                "BiogText": [
+                    [
+                        "climbing",
+                        "scaling walls"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "18*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a better swimmer"
+                ],
+                "BiogText": [
+                    [
+                        "swimming"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "17*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a better brawler"
+                ],
+                "BiogText": [
+                    [
+                        "fisticuffs",
+                        "boxing",
+                        "brawling"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "30*+3"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "Your frail health as a child has made*you ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Less resistant to poisons"
+                ],
+                "BiogText": [
+                    [
+                        "had to be careful what you ate, as there were many foods,*apparently harmless, that could force you to a feverish day in bed. "
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "RP*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Less resistant to disease"
+                ],
+                "BiogText": [
+                    [
+                        "had some difficulties recovering from the occasional flu"
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "RD*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Easily tired"
+                ],
+                "BiogText": [
+                    [
+                        "have felt excessively exhausted after prolonged exertion"
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "FT*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Less resistant to magic"
+                ],
+                "BiogText": [
+                    [
+                        "have felt almost sick on those rare occasions when you*have found yourself near the passing spellcaster"
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "MR*-5"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "At an early age, your family considered$it important*that you learn how to ___.",
+            "One of the most important survival skills$you picked up*was how to ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Mend simple wounds"
+                ],
+                "BiogText": [
+                    [
+                        "medicine"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "0*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Ingratiate yourself"
+                ],
+                "BiogText": [
+                    [
+                        "etiquette",
+                        "manners",
+                        "decorum",
+                        "good form"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "1*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Boss people around"
+                ],
+                "BiogText": [
+                    [
+                        "intimidation",
+                        "the way of the streets",
+                        "bullying"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "2*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Haggle with merchants"
+                ],
+                "BiogText": [
+                    [
+                        "haggling",
+                        "negotiation",
+                        "bargaining"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "14*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Fight with a knife"
+                ],
+                "BiogText": [
+                    [
+                        "knife-fighting"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "28*+3"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "Since childhood, you have saved  ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "100 gold pieces"
+                ],
+                "BiogText": [
+                    [
+                        "a bag containing 100 gold pieces"
+                    ]
+                ],
+                "Effect": [
+                    0
+                ],
+                "EffectDetails":[
+                    "100"
+                ]
+            },
+            {
+                "Answer": [
+                    "A favorite book",
+                    "Your favorite book",
+                    "A book"
+                ],
+                "BiogText": [
+                    [
+                        "a marvelous book"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "7*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A cuirass"
+                ],
+                "BiogText": [
+                    [
+                        "a cuirass"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "2*0*201&2*0*202"
+                ]
+            },
+            {
+                "Answer": [
+                    "A dozen arrows"
+                ],
+                "BiogText": [
+                    [
+                        "a quiver of arrows"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*18*1$12"
+                ]
+            },
+            {
+                "Answer": [
+                    "A pearl"
+                ],
+                "BiogText": [
+                    [
+                        "a pearl"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "22*1*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A katana"
+                ],
+                "BiogText": [
+                    [
+                        "a katana"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*8*1"
+                ]
+            },
+            {
+                "Answer": [
+                    "An elven flail"
+                ],
+                "BiogText": [
+                    [
+                        "an elven flail"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*12*4"
+                ]
+            },
+            {
+                "Answer": [
+                    "A buckler"
+                ],
+                "BiogText": [
+                    [
+                        "a buckler"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "2*7*2"
+                ]
+            },
+            {
+                "Answer": [
+                    "A round shield"
+                ],
+                "BiogText": [
+                    [
+                        "a round shield"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "2*8*2"
+                ]
+            },
+            {
+                "Answer": [
+                    "An amulet"
+                ],
+                "BiogText": [
+                    [
+                        "an amulet"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "25*0*0"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "In between formal study,$you spent your*time ___.",
+            "Whenever you had a chance growing up$you liked*to spend time ___.",
+            "As much as you are able, you ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "socializing with aristocrats",
+                    "socialize with aristocrats"
+                ],
+                "BiogText": [
+                    [
+                        "learning how to tell the higher ups what they wanted to hear"
+                    ],
+                    [
+                        "social climbing",
+                        "hobnobbing",
+                        "socializing",
+                        "mingling with the nobility",
+                        "keeping company with the nobility"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    1,
+                    1
+                ],
+                "EffectDetails":[
+                    "1*+3",
+                    "r3*+5",
+                    "r0*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "learning streetsmarts",
+                    "learn streetsmarts"
+                ],
+                "BiogText": [
+                    [
+                        "learning how to talk tough with the locals"
+                    ],
+                    [
+                        "slumming",
+                        "urban adventure",
+                        "mastering the city's ways",
+                        "navigating the city's underbelly"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    1,
+                    1,
+                    1
+                ],
+                "EffectDetails":[
+                    "2*+3",
+                    "r0*+2",
+                    "r4*+3",
+                    "r3*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "practicing acrobatics",
+                    "practice acrobatics"
+                ],
+                "BiogText": [
+                    [
+                        "exercising or practicing acrobatic techniques for defense"
+                    ],
+                    [
+                        "acrobatics",
+                        "practicing acrobatics",
+                        "tumbling",
+                        "perfecting your agility",
+                        "honing your physical prowess"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    3,
+                    3
+                ],
+                "EffectDetails":[
+                    "3*+2",
+                    "20*+2",
+                    "18*+2"
+                ]
+            },
+            {
+                "Answer": [
+                    "trespassing",
+                    "trespass"
+                ],
+                "BiogText": [
+                    [
+                        "training your ability to move around undetected"
+                    ],
+                    [
+                        "sneaking around",
+                        "stalking",
+                        "exploring forbidden places",
+                        "exploring restricted grounds"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "16*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "learning economics",
+                    "study economics"
+                ],
+                "BiogText": [
+                    [
+                        "talking and haggling with the merchants in town"
+                    ],
+                    [
+                        "economics",
+                        "haggling",
+                        "studying economics",
+                        "studying trade and wealth",
+                        "delving into market affairs"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "14*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "swimming",
+                    "swim"
+                ],
+                "BiogText": [
+                    [
+                        "swimming in the nearby lake"
+                    ],
+                    [
+                        "swimming",
+                        "mastering the waters",
+                        "perfecting your aquatic skills"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "17*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "sparring",
+                    "spar"
+                ],
+                "BiogText": [
+                    [
+                        "sparring with off-duty members of the town guard"
+                    ],
+                    [
+                        "sparring",
+                        "boxing",
+                        "training in unarmed combat",
+                        "practicing martial disciplines"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "30*+3"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "You feel most comfortable ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "On stable ground"
+                ],
+                "BiogText": [
+                    [
+                        "standing on firm ground"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "21*+4"
+                ]
+            },
+            {
+                "Answer": [
+                    "In the water"
+                ],
+                "BiogText": [
+                    [
+                        "floating in cool waters"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "17*+4"
+                ]
+            },
+            {
+                "Answer": [
+                    "On a ledge or tree"
+                ],
+                "BiogText": [
+                    [
+                        "balanced high above"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "18*+4"
+                ]
+            },
+            {
+                "Answer": [
+                    "Anywhere dark"
+                ],
+                "BiogText": [
+                    [
+                        "shrouded in darkness"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "16*+4"
+                ]
+            },
+            {
+                "Answer": [
+                    "With other people"
+                ],
+                "BiogText": [
+                    [
+                        "amid friendly faces"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    3
+                ],
+                "EffectDetails":[
+                    "1*+2",
+                    "2*+2"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "You have the most trouble ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Resisting poisons"
+                ],
+                "BiogText": [
+                    [
+                        "withstanding even mild toxins"
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "RP*-10"
+                ]
+            },
+            {
+                "Answer": [
+                    "Staying awake and alert"
+                ],
+                "BiogText": [
+                    [
+                        "maintaining focus when fatigued"
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "FT*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Getting along with others"
+                ],
+                "BiogText": [
+                    [
+                        "finding common ground with others"
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "RR*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Avoiding diseases"
+                ],
+                "BiogText": [
+                    [
+                        "fighting off common ailments"
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "RD*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Resisting magic"
+                ],
+                "BiogText": [
+                    [
+                        "resisting mystical influences"
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "MR*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Fighting",
+                    "Fighting and parrying"
+                ],
+                "BiogText": [
+                    [
+                        "prevailing in a duel"
+                    ]
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "TH*-5"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "Scrounging through an alley, you came upon ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Two hundred gold pieces."
+                ],
+                "BiogText": [
+                    [
+                        "a bag filled with gold",
+                        "a bag with 200 gold pieces",
+                        "a gold-filled purse",
+                        "a hefty purse of gleaming coins"
+                    ]
+                ],
+                "Effect": [
+                    0
+                ],
+                "EffectDetails":[
+                    "200"
+                ]
+            },
+            {
+                "Answer": [
+                    "A book"
+                ],
+                "BiogText": [
+                    [
+                        "a most wonderful book",
+                        "an insightful book",
+                        "a fascinating tome",
+                        "a leather-bound tome of curious design"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "7*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A ruby"
+                ],
+                "BiogText": [
+                    [
+                        "a single beautiful ruby",
+                        "an exquisite red ruby",
+                        "a gem of deepest crimson"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "14*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A silver flail"
+                ],
+                "BiogText": [
+                    [
+                        "a flail forged in silver",
+                        "a sparkling silver flail",
+                        "a warrior's abandoned flail"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*12*3"
+                ]
+            },
+            {
+                "Answer": [
+                    "An amulet"
+                ],
+                "BiogText": [
+                    [
+                        "an amulet",
+                        "a strange pendant of unknown origin"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "25*0*0"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "You were loaned and later allowed to keep ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "200 gold pieces"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    0
+                ],
+                "EffectDetails":[
+                    "200"
+                ]
+            },
+            {
+                "Answer": [
+                    "A book",
+                    "A great book",
+                    "An interesting book"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "7*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "An elven flail"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*12*4"
+                ]
+            },
+            {
+                "Answer": [
+                    "A cuirass"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "2*0*201"
+                ]
+            },
+            {
+                "Answer": [
+                    "Pauldrons"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    2,
+                    2
+                ],
+                "EffectDetails":[
+                    "2*3*201",
+                    "2*4*201"
+                ]
+            },
+            {
+                "Answer": [
+                    "A dai-katana"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*10*0&3*10*1"
+                ]
+            },
+            {
+                "Answer": [
+                    "A katana"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*8*2"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "After a months work, you have ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "100 gold pieces"
+                ],
+                "BiogText": [
+                    [
+                        "amassed a small fortune of 100 gold pieces"
+                    ]
+                ],
+                "Effect": [
+                    0
+                ],
+                "EffectDetails":[
+                    "100"
+                ]
+            },
+            {
+                "Answer": [
+                    "A great book"
+                ],
+                "BiogText": [
+                    [
+                        "acquired a great book of profound knowledge"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "7*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A Dozen Arrows"
+                ],
+                "BiogText": [
+                    [
+                        "crafted a dozen fine arrows for your bow"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*18*1$12"
+                ]
+            },
+            {
+                "Answer": [
+                    "A ring"
+                ],
+                "BiogText": [
+                    [
+                        "come into possession of an ornate golden ring"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "25*2*0"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "Given your choice of reward, you would*choose ___.",
+            "Given 200 gold pieces as a reward,*you decided to ___.",
+            "In gratitude for services rendered,*you were rewarded with ___.",
+            "Before you set out,*your mother gave you ___.",
+            "Before you set out,*you brought with you ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "200 gold pieces",
+                    "Save it",
+                    "Over 200 gold pieces",
+                    "100 gold pieces"
+                ],
+                "BiogText": [
+                    [
+                        "a bag filled with gold",
+                        "a bag with 200 gold pieces",
+                        "a gold-filled purse",
+                        "200 gold pieces"
+                    ]
+                ],
+                "Effect": [
+                    0,
+                    0,
+                    0
+                ],
+                "EffectDetails":[
+                    "200",
+                    "250",
+                    "100"
+                ]
+            },
+            {
+                "Answer": [
+                    "An ebony dagger",
+                    "Buy an ebony dagger"
+                ],
+                "BiogText": [
+                    [
+                        "an ebony dagger",
+                        "a dagger wrought of ebony"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*0*9"
+                ]
+            },
+            {
+                "Answer": [
+                    "A book&An interesting book",                    
+                    "Buy a good book&Buy a rare book&Buy a book",
+                    "Her favorite book"
+                ],
+                "BiogText": [
+                    [
+                        "a most wonderful book",
+                        "an insightful book",
+                        "a fascinating tome"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "7*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A ruby",
+                    "Buy a ruby"
+                ],
+                "BiogText": [
+                    [
+                        "a single beautiful ruby",
+                        "an exquisite red ruby",
+                        "a fine red ruby"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "14*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A silver staff",
+                    "Buy a silver staff"
+                ],
+                "BiogText": [
+                    [
+                        "a staff forged in silver",
+                        "a sparkling silver staff",
+                        "a silver staff"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*2*3"
+                ]
+            },
+            {
+                "Answer": [
+                    "An amulet",
+                    "Buy an amulet"
+                ],
+                "BiogText": [
+                    [
+                        "an amulet"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "25*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A suit of armor",
+                    "Buy a cheap suit of armor"
+                ],
+                "BiogText": [
+                    [
+                        "a set of armor"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "2*2*201",
+                    "2*3*201",
+                    "2*4*201",
+                    "2*0*201"
+                ]
+            },
+            {
+                "Answer": [
+                    "A silver mace",
+                    "Buy a silver mace"
+                ],
+                "BiogText": [
+                    [
+                        "a beautiful silver mace"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*11*3"
+                ]
+            },
+            {
+                "Answer": [
+                    "A pearl",
+                    "Buy a pearl"
+                ],
+                "BiogText": [
+                    [
+                        "a pearl",
+                        "Buy a pearl"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "22*1*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "An elven flail",
+                    "Buy an elven flail"
+                ],
+                "BiogText": [
+                    [
+                        "an elven flail",
+                        "Buy an elven flail"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*12*4"
+                ]
+            },
+            {
+                "Answer": [
+                    "A cuirass",
+                    "Buy a cuirass"
+                ],
+                "BiogText": [
+                    [
+                        "a cuirass",
+                        "Buy a cuirass"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "2*0*101"
+                ]
+            },
+            {
+                "Answer": [
+                    "A buckler",
+                    "Buy a buckler"
+                ],
+                "BiogText": [
+                    [
+                        "a buckler",
+                        "Buy a buckler"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "2*7*2"
+                ]
+            },
+            {
+                "Answer": [
+                    "Gauntlets",
+                    "Buy a pair of gauntlets"
+                ],
+                "BiogText": [
+                    [
+                        "a pair of gauntlets",
+                        "Buy a pair of gauntlets"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "2*1*201"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "Of all disagreeable types, you have$the*most personal hatred for ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Sanctimonious priests"
+                ],
+                "BiogText": [
+                    [
+                        "religious zealots",
+                        "maniacal priests",
+                        "religious fanatics"
+                    ],
+                    [
+                        "priest",
+                        "cleric"
+                    ],
+                    [
+                        "a priest",
+                        "a cleric"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AE*M*8*12*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Diabolic wizards"
+                ],
+                "BiogText": [
+                    [
+                        "malevolent wizards",
+                        "fanatical warlocks"
+                    ],
+                    [
+                        "wizard",
+                        "sorceror",
+                        "mage"
+                    ],
+                    [
+                        "a wizard",
+                        "a mage"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AE*M*8*2*+4"
+                ]
+            },
+            {
+                "Answer": [
+                    "Stupid peasants"
+                ],
+                "BiogText": [
+                    [
+                        "misled peasants",
+                        "cretinous peasants",
+                        "half-witted farmers"
+                    ],
+                    [
+                        "revolutionary",
+                        "anarchist"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AE*M*8*8*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Power-mad robber barons"
+                ],
+                "BiogText": [
+                    [
+                        "corrupt knights",
+                        "oppressive warriors",
+                        "beserker soldiers"
+                    ],
+                    [
+                        "warlord",
+                        "robber baron"
+                    ],
+                    [
+                        "a knight",
+                        "a noble"
+                    ],
+                    [
+                        "noble",
+                        "lord",
+                        "gentleman"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AE*M*8*17*+4"
+                ]
+            },
+            {
+                "Answer": [
+                    "Immoral assassins"
+                ],
+                "BiogText": [
+                    [
+                        "assassin"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AE*M*8*11*+2"
+                ]
+            },
+            {
+                "Answer": [
+                    "Greedy Merchants"
+                ],
+                "BiogText": [
+                    [
+                        "a merchant",
+                        "a speculator",
+                        "a financier"
+                    ],
+                    [
+                        "merchant"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AE*M*8*11*+2"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "You are intimate friends with ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "a Monk"
+                ],
+                "BiogText": [
+                    [
+                        "priest",
+                        "cleric"
+                    ],
+                    [
+                        "a priest",
+                        "a cleric"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*O*8*12*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "a Mage"
+                ],
+                "BiogText": [
+                    [
+                        "wizard",
+                        "sorceror",
+                        "mage"
+                    ],
+                    [
+                        "a wizard",
+                        "a mage"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*O*8*2*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "a Rogue"
+                ],
+                "BiogText": [
+                    [
+                        "revolutionary",
+                        "anarchist"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*O*8*8*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "a Warrior"
+                ],
+                "BiogText": [
+                    [
+                        "a knight",
+                        "a noble"
+                    ],
+                    [
+                        "noble",
+                        "lord",
+                        "gentleman"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*O*8*17*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "an Assassin"
+                ],
+                "BiogText": [
+                    [
+                        "assassin"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*O*8*11*+1"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "What god, if any, do you worship?"
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "None"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "r2*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Arkay, Birth and Death God"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "rf82*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Zenithar, God of Commerce"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "rf84*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Mara, the Mother Goddess"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "rf88*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Dibella, Goddess of Beauty"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "rf98*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Julianos, God of Logic"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "rf94*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Akatosh, God of Time"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "rf92*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Stendarr, God of Mercy"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "rf106*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Kynareth, Goddess of Air"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "rf36*+5"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "What motivates you into a life of adventure?"
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Riches"
+                ],
+                "BiogText": [
+                    [
+                        "He could ruin anyone economically who moved against him",
+                        "You also envied him for the gold of the Imperial treasury",
+                        "you decided nothing else mattered but gold"
+                    ],
+                    [
+                        "talking and haggling with the merchants of the Imperial City"
+                    ]
+                ],
+                "Effect": [
+                    0
+                ],
+                "EffectDetails":[
+                    "500"
+                ]
+            },
+            {
+                "Answer": [
+                    "Fame"
+                ],
+                "BiogText": [
+                    [
+                        "You longed to be the one to gain the honor of deposing him",
+                        "But you pitied Tharn, for he had to move incognito",
+                        "you realized you had a great destiny ahead of you"
+                    ],
+                    [
+                        "sparring with off-duty members of the Imperial Guard"
+                    ]
+                ],
+                "Effect":[
+                    1,
+                    1
+                ],
+                "EffectDetails":[
+                    "r4*+10",
+                    "r2*+10"
+                ]
+            },
+            {
+                "Answer": [
+                    "Knowledge"
+                ],
+                "BiogText": [
+                    [
+                        "You marvelled at the knowledge Tharn must have accrued.",
+                        "You also envied Tharn for his incredible knowlege",
+                        "you began to train your mind to hold great knowledge"
+                    ],
+                    [
+                        "learning how to tell the nobles what they wanted to hear"
+                    ]
+                ],
+                "Effect":[
+                    2
+                ],
+                "EffectDetails":[
+                    "7*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "Fun"
+                ],
+                "BiogText": [
+                    [
+                        "If it weren't suicidal, you would have enjoyed working against him",
+                        "It seemed to you that the path to power was seldom fun",
+                        "you developed a sense of humor and a sense of fun"
+                    ],
+                    [
+                        "swimming in the murky black waters of the Caledon River"
+                    ]
+                ],
+                "Effect":[
+                    3,
+                    3
+                ],
+                "EffectDetails":[
+                    "1*+3",
+                    "2*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Helping Others"
+                ],
+                "BiogText": [
+                    [
+                        "You vowed to avenge Tharn's evil against the innocent villagers",
+                        "You secretly found Tharn and his cruelty nauseating",
+                        "you developed a system of honor, giving your life meaning"
+                    ],
+                    [
+                        "learning how to talk tough with the Imperial City locals"
+                    ]
+                ],
+                "Effect":[
+                    1
+                ],
+                "EffectDetails":[
+                    "r0*+10"
+                ]
+            }
+        ]
+    
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "You fondly remember this childhood friend that,$despite*his age, was able to ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "talk like an adult"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "2*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "open doors without the key"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "13*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "perform magic tricks"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "24*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "infallibly throw pebbles$at birds"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "33*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "take on the features$of anyone"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "39*+3"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "The first real job you obtained, implied ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "guarding a merchant's shop"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    0,
+                    1
+                ],
+                "EffectDetails":[
+                    "200",
+                    "r1*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "assisting a local wizard$in his studies"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    0,
+                    1
+                ],
+                "EffectDetails":[
+                    "100",
+                    "r2*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "acting as the lookout for$a band of burglars"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    0,
+                    1
+                ],
+                "EffectDetails":[
+                    "50",
+                    "r4*+5"
+                ]
+            },
+            {
+                "Answer": [
+                    "being the helping hand$of the town smith"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    0,
+                    1,
+                    3,
+                    3
+                ],
+                "EffectDetails":[
+                    "150",
+                    "r1*+5",
+                    "36*+1",
+                    "37*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "working as the mayor$attendant"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    0,
+                    1
+                ],
+                "EffectDetails":[
+                    "250",
+                    "r3*+5"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 1,
+        "Question": [
+            "After the College of [%ms], what school of$magic have you*been studying the second longest?",
+            "The first school of magic you were*introduced to was ___.",
+            "As you grew older, you received$additional*magical training in ___.",
+            "What school of magic have you been$studying the longest?",
+            "In your free time, you nurtured a%personal interest*for ___ spells.",
+            "As the years went by, you developed$a deep*fascination with ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Destruction",
+                    "The School of Destruction"
+                ],
+                "BiogText": [
+                    [
+                        "sending sparks of flame and ice flying around the yard",
+                        "cast spells of destruction",
+                        "casting offensive spells",
+                        "the School of Destruction",
+                        "destructive"
+                    ],
+                    [
+                        "cast spells of destruction",
+                        "cast the Spark spell"
+                    ],
+                    [
+                        "practicing spells of destruction with the new Imperial Battlemage",
+                        "destruction"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "22*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Restoration",
+                    "The School of Restoration"
+                ],
+                "BiogText": [
+                    [
+                        "finding a wounded butterfly and send it flying again",
+                        "perform healings and cures",
+                        "casting restorative spells",
+                        "the School of Restoration",
+                        "restorative"
+                    ],
+                    [
+                        "perform healings and cures",
+                        "cast Light Healing spells"
+                    ],
+                    [
+                        "heal the damage your other spells caused",
+                        "perfecting your curative spells with the priests of a local temple",
+                        "healing"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "23*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Illusion",
+                    "The School of Illusion"
+                ],
+                "BiogText": [
+                    [
+                        "playing hide and seek, though she always turned invisible",
+                        "vanish from human eyes",
+                        "casting illusionary spells",
+                        "the School of Illusion",
+                        "illusionary"
+                    ],
+                    [
+                        "vanish from human eyes",
+                        "turn yourself invisible"
+                    ],
+                    [
+                        "turn invisible to avoid your parents",
+                        "illusion"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "24*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Alteration",
+                    "The School of Alteration"
+                ],
+                "BiogText": [
+                    [
+                        "leaping from the roof and then falling, slowly, like a leaf",
+                        "change your body's weight",
+                        "casting alteration spells",
+                        "the School of Alteration",
+                        "protean"
+                    ],
+                    [
+                        "change your body's weight",
+                        "fall from most any height"
+                    ],
+                    [
+                        "alter the fabric of reality in more subtle ways",
+                        "studying and practicing your spells of the college of alteration",
+                        "alteration"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "25*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Thaumaturgy",
+                    "The School of Thaumaturgy"
+                ],
+                "BiogText": [
+                    [
+                        "walking on the surface on a nearby lake like it were ground",
+                        "walk on the water's surface",
+                        "casting thaumaturgical spells",
+                        "the School of Thaumaturgy",
+                        "thaumaturgical"
+                    ],
+                    [
+                        "walk on the water's surface",
+                        "enhance your natural senses"
+                    ],
+                    [
+                        "sharpen your natural and unnatural senses",
+                        "strengthening the power of your senses with Thaumaturgic rituals",
+                        "thaumaturgy"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "26*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Mysticism",
+                    "The School of Mysticism"
+                ],
+                "BiogText": [
+                    [
+                        "casting a spell that made it impossible for you to speak",
+                        "dispel sound from the air",
+                        "casting mystical spells",
+                        "the School of Mysticism",
+                        "mystic"
+                    ],
+                    [
+                        "dispel sound from the air",
+                        "manipulate arcane forces"
+                    ],
+                    [
+                        "perceive the more subtle energies of other worlds",
+                        "studying otherwordly forces, and learning to wield their power",
+                        "mysticism"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "27*+3"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 1,
+        "Question": [
+            "You have the most trouble ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Resisting poisons"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "RP*-10"
+                ]
+            },
+            {
+                "Answer": [
+                    "Staying awake and alert"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "FT*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Getting along with others"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "RR*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Avoiding diseases"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "RD*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Resisting magic"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "MR*-5"
+                ]
+            },
+            {
+                "Answer": [
+                    "Fighting without magic"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    4
+                ],
+                "EffectDetails":[
+                    "TH*-5"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 2,
+        "Question": [
+            "Where is your expertise in combat?",
+            "You spend any free time you have*training with ___.",
+            "You have a certain degree of training*with ___.",
+            "Your favored weapon type is ___.",
+            "You are most fond of using ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Short-bladed weapons"
+                ],
+                "BiogText": [
+                    [
+                        "tanto weaponry",
+                        "shortblade-work",
+                        "dagger fighting",
+                        "short blade"
+                    ],
+                    [
+                        "fight with a dagger"
+                    ],
+                    [
+                        "handed you a dagger",
+                        "tossed you a tanto"
+                    ],
+                    [
+                        "dagger",
+                        "tanto",
+                        "shortsword"
+                    ],
+                    [
+                        "drove a stiletto into his heart",
+                        "slit his throat with your dagger"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "28*+3",
+                    "3*0*3&3*4*2&3*4*3&3*3*1&3*0*4&3*1*4"
+                ]
+            },
+            {
+                "Answer": [
+                    "Hand-to-hand combat"
+                ],
+                "BiogText": [
+                    [
+                        "martial arts",
+                        "hand-to-hand",
+                        "boxing",
+                        "sparring",
+                        "fighting"
+                    ],
+                    [
+                        "box",
+                        "kick and punch"
+                    ],
+                    [
+                        "snapped his neck with your other hand",
+                        "strangled him where he lay"
+                    ],
+                    [
+                        "bowed to you"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "30*+3",
+                    "2*1*201"
+                ]
+            },
+            {
+                "Answer": [
+                    "Axe fighting"
+                ],
+                "BiogText": [
+                    [
+                        "axe fighting",
+                        "hatchet weaponry"
+                    ],
+                    [
+                        "fight with an axe"
+                    ],
+                    [
+                        "gave you his axe",
+                        "handed you an axe"
+                    ],
+                    [
+                        "battleaxe",
+                        "waraxe",
+                        "axe"
+                    ],
+                    [
+                        "buried your hatchet in his chest",
+                        "hacked him to pieces with your axe"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "31*+3",
+                    "3*14*1&3*15*1&3*14*2"
+                ]
+            },
+            {
+                "Answer": [
+                    "Blunt weapons"
+                ],
+                "BiogText": [
+                    [
+                        "club fighting",
+                        "blunt weaponry",
+                        "staff fighting",
+                        "blunt weapon"
+                    ],
+                    [
+                        "use a club"
+                    ],
+                    [
+                        "gave you a mace",
+                        "handed you a mace"
+                    ],
+                    [
+                        "flail",
+                        "mace",
+                        "warhammer",
+                        "staff"
+                    ],
+                    [
+                        "crushed his skull with your mace",
+                        "clubbed him to death with your flail"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "32*+3",
+                    "3*2*1&3*2*2&3*11*1&3*12*1&3*13*1"
+                ]
+            },
+            {
+                "Answer": [
+                    "Longblade"
+                ],
+                "BiogText": [
+                    [
+                        "longblade",
+                        "fencing",
+                        "swordfighting"
+                    ],
+                    [
+                        "fence",
+                        "fight with a blade"
+                    ],
+                    [
+                        "handed you a sword",
+                        "gave you a blade"
+                    ],
+                    [
+                        "broadsword",
+                        "saber",
+                        "katana",
+                        "claymore"
+                    ],
+                    [
+                        "gutted him with your handy katana",
+                        "hacked off his head with your claymore"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "29*+3",
+                    "3*8*1&3*7*2&3*8*2&3*9*1&3*10*1"
+                ]
+            },
+            {
+                "Answer": [
+                    "Archery"
+                ],
+                "BiogText": [
+                    [
+                        "archery",
+                        "bow and arrow"
+                    ],
+                    [
+                        "shoot an arrow"
+                    ],
+                    [
+                        "took your bow from you"
+                    ],
+                    [
+                        "archery",
+                        "longbow",
+                        "shortbow"
+                    ],
+                    [
+                        "pushed an arrow through his skull"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2,
+                    2
+                ],
+                "EffectDetails":[
+                    "33*+3",
+                    "3*16*1&3*17*1&3*16*2&3*18*1$10"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 2,
+        "Question": [
+            "As a child, you daydreamt of battling$foes wielding ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "a lightning fast dagger"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "28*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "nothing else but your$bare hands"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "30*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a huge, deadly axe"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "31*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a simple staff"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "32*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a legendary sword"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "29*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a powerful longbow"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "33*+3"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 2,
+        "Question": [
+            "Besides [%cs], you are best at ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Short-bladed weapons"
+                ],
+                "BiogText": [
+                    [
+                        "short blade"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "28*+3",
+                    "3*3*1"
+                ]
+            },
+            {
+                "Answer": [
+                    "Hand-to-hand combat"
+                ],
+                "BiogText": [
+                    [
+                        "hand-to-hand"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "30*+3",
+                    "2*1*201"
+                ]
+            },
+            {
+                "Answer": [
+                    "Axe fighting"
+                ],
+                "BiogText": [
+                    [
+                        "axe fighting"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "31*+3",
+                    "3*15*1"
+                ]
+            },
+            {
+                "Answer": [
+                    "Blunt weapons"
+                ],
+                "BiogText": [
+                    [
+                        "blunt weapon"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "32*+3",
+                    "3*13*1"
+                ]
+            },
+            {
+                "Answer": [
+                    "Longblade"
+                ],
+                "BiogText": [
+                    [
+                        "longblade",
+                        "fencing",
+                        "swordfighting"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "29*+3",
+                    "3*9*1"
+                ]
+            },
+            {
+                "Answer": [
+                    "Archery"
+                ],
+                "BiogText": [
+                    [
+                        "marksmanship",
+                        "archery"
+                    ]
+                ],
+                "Effect": [
+                    3,
+                    2
+                ],
+                "EffectDetails":[
+                    "33*+3",
+                    "3*16*1"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 3,
+        "Question": [
+            "What thieving skill have you been studying*the longest?",
+            "Which of the following skills have you$been studying the longest?",
+            "What thieving skill have you been*practicing the hardest?",
+            "The one skill you could not work*without must be ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Dodging"
+                ],
+                "BiogText": [
+                    [
+                        "dodging techniques",
+                        "defensive combat techniques",
+                        "dodging"
+                    ],
+                    [
+                        "dodge"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "20*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Stealth",
+                    "Stealthy Movement"
+                ],
+                "BiogText": [
+                    [
+                        "the art of silent movement",
+                        "the skill of moving stealthily",
+                        "concealment",
+                        "hiding in shadows",
+                        "evasion",
+                        "subterfuge"
+                    ],
+                    [
+                        "sneak"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "16*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Backstabbing"
+                ],
+                "BiogText": [
+                    [
+                        "techniques for a skillful backstab",
+                        "stabbing the back of a live target",
+                        "backstabbing",
+                        "dirty tricks",
+                        "dirty fighting"
+                    ],
+                    [
+                        "backstab"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "19*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Lockpicking"
+                ],
+                "BiogText": [
+                    [
+                        "lockpicking skills",
+                        "with his variety of picks and locks"
+                    ],
+                    [
+                        "pick locks"
+                    ],
+                    [
+                        "locks",
+                        "locks and picks"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "13*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Pickpocketing"
+                ],
+                "BiogText": [
+                    [
+                        "pickpocketing techniques",
+                        "ways to make every pocket accessible",
+                        "picking pockets",
+                        "pickpocketing"
+                    ],
+                    [
+                        "pick pockets"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "15*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Climbing"
+                ],
+                "BiogText": [
+                    [
+                        "honing your ability to scale a wall",
+                        "methods of climbing varieties of walls",
+                        "climbing",
+                        "scaling walls"
+                    ],
+                    [
+                        "climb",
+                        "climb walls"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "18*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Critical-Striking"
+                ],
+                "BiogText": [
+                    [
+                        "the ancient arts of assassination",
+                        "methods to make any blow a fatal one"
+                    ],
+                    [
+                        "strike fatally"
+                    ],
+                    [
+                        "striking vital spots",
+                        "hitting where it hurts the most"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "34*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Running"
+                ],
+                "BiogText": [
+                    [
+                        "improving your speed",
+                        "making yourself a faster runner"
+                    ],
+                    [
+                        "run",
+                        "run fast"
+                    ],
+                    [
+                        "running swiftly",
+                        "being as fast as possible"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "21*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Jumping"
+                ],
+                "BiogText": [
+                    [
+                        "practicing jumping high and long",
+                        "developing your jumping ability"
+                    ],
+                    [
+                        "jump",
+                        "jump high"
+                    ],
+                    [
+                        "leaping and tumbling",
+                        "practicing acrobatics"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "3*+3"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 3,
+        "Question": [
+            "You can get most of the things you want by$stealing from ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Rich Nobles"
+                ],
+                "BiogText": [
+                    [
+                        "palace",
+                        "castle",
+                        "mansion"
+                    ],
+                    [
+                        "a knight",
+                        "a noble"
+                    ],
+                    [
+                        "squires",
+                        "brats",
+                        "aristocrats"
+                    ],
+                    [
+                        "noble",
+                        "lord",
+                        "gentleman"
+                    ],
+                    [
+                        "shortsword",
+                        "fine blade"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "25*3*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "Mages and Sages",
+                    "Sages and Mages",
+                    "Scholar Types"
+                ],
+                "BiogText": [
+                    [
+                        "Mages Guild",
+                        "School of Julianos"
+                    ],
+                    [
+                        "a wizard",
+                        "a mage"
+                    ],
+                    [
+                        "apprentices",
+                        "students",
+                        "novices",
+                        "scholars"
+                    ],
+                    [
+                        "mage"
+                    ],
+                    [
+                        "book"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "7*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "Established Temples"
+                ],
+                "BiogText": [
+                    [
+                        "temple",
+                        "chantry",
+                        "monstery",
+                        "abbey"
+                    ],
+                    [
+                        "a priest",
+                        "a cleric"
+                    ],
+                    [
+                        "disciples",
+                        "neonates"
+                    ],
+                    [
+                        "priest",
+                        "cleric"
+                    ],
+                    [
+                        "bottle of holy water"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "10*4*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "Diversified Merchants"
+                ],
+                "BiogText": [
+                    [
+                        "college",
+                        "school",
+                        "training ground"
+                    ],
+                    [
+                        "a merchant",
+                        "a speculator",
+                        "a financier"
+                    ],
+                    [
+                        "students",
+                        "brats",
+                        "squires"
+                    ],
+                    [
+                        "merchant"
+                    ],
+                    [
+                        "dagger and a tanto",
+                        "tanto and a dagger",
+                        "assortment of blades"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "25*5*0"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 3,
+        "Question": [
+            "Though certainly not due to hard work,$you happen legitimately to own ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Over 200 gold pieces"
+                ],
+                "BiogText": [
+                    [
+                        "a bag filled with gold",
+                        "a bag with 200 gold pieces",
+                        "a gold-filled purse"
+                    ]
+                ],
+                "Effect": [
+                    0
+                ],
+                "EffectDetails":[
+                    "250"
+                ]
+            },
+            {
+                "Answer": [
+                    "An ebony dagger"
+                ],
+                "BiogText": [
+                    [
+                        "an ebony dagger",
+                        "a dagger wrought of ebony"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*0*9"
+                ]
+            },
+            {
+                "Answer": [
+                    "A book"
+                ],
+                "BiogText": [
+                    [
+                        "a most wonderful book",
+                        "an insightful book",
+                        "a fascinating tome"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "7*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A ruby"
+                ],
+                "BiogText": [
+                    [
+                        "a single beautiful ruby",
+                        "an exquisite red ruby"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "14*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "A silver staff"
+                ],
+                "BiogText": [
+                    [
+                        "a staff forged in silver",
+                        "a sparkling silver staff"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "3*2*3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Some holy water"
+                ],
+                "BiogText": [
+                    [
+                        "a flask of holy water",
+                        "a bottle of holy water"
+                    ]
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "10*4*0"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 3,
+        "Question": [
+            "What motivates you into a life of*thievery?"
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "Riches"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    0
+                ],
+                "EffectDetails":[
+                    "500"
+                ]
+            },
+            {
+                "Answer": [
+                    "Fame"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1,
+                    1
+                ],
+                "EffectDetails":[
+                    "r4*+10",
+                    "r2*+10"
+                ]
+            },
+            {
+                "Answer": [
+                    "Knowledge"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    2
+                ],
+                "EffectDetails":[
+                    "7*0*0"
+                ]
+            },
+            {
+                "Answer": [
+                    "Fun"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    3,
+                    3
+                ],
+                "EffectDetails":[
+                    "1*+3",
+                    "2*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "Helping Others"
+                ],
+                "BiogText": [
+                ],
+                "Effect": [
+                    1
+                ],
+                "EffectDetails":[
+                    "r0*+10"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 3,
+        "Question": [
+            "You preferred criminal method is ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "catburglary"
+                ],
+                "BiogText": [
+                    [
+                        "break into some merchant's house",
+                        "check out the pickings in the area",
+                        "see if the locals locked their windows"
+                    ],
+                    [
+                        "breaking and entering. And stealing"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*F*7*7*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "mugging"
+                ],
+                "BiogText": [
+                    [
+                        "beat up a few rich-looking locals",
+                        "lure a nabob into a nearby alley"
+                    ],
+                    [
+                        "beating up some nobs for their gold"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*F*7*8*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "pickpocketing"
+                ],
+                "BiogText": [
+                    [
+                        "see what the locals had in their pockets",
+                        "check out what the local pockets offered",
+                        "do a little practice pickpocketing"
+                    ],
+                    [
+                        "pickpocketing around the village"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*F*7*10*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "swindling"
+                ],
+                "BiogText": [
+                    [
+                        "part some of the locals and their loot",
+                        "see how stupid the local populace was",
+                        "spread a little misinformation for money"
+                    ],
+                    [
+                        "swindling some stupes out of their gold"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*F*7*6*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "smuggling"
+                ],
+                "BiogText": [
+                    [
+                        "see what smuggling opportunities were available",
+                        "sell a few blackmarket articles for profit",
+                        "see what the merchants wanted but could not get"
+                    ],
+                    [
+                        "smuggling some Aegrotat into the village"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*F*7*9*+1"
+                ]
+            },
+            {
+                "Answer": [
+                    "bankrobbing"
+                ],
+                "BiogText": [
+                    [
+                        "check out the security of the local bank",
+                        "begin studying the layout of the local bank",
+                        "start innocently inquiring about the local bank"
+                    ],
+                    [
+                        "making an illegal withdrawal at the bank"
+                    ]
+                ],
+                "Effect": [
+                    5
+                ],
+                "EffectDetails":[
+                    "AF*F*7*5*+1"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 4,
+        "Question": [
+            "You are friendlier than most with ___.",
+            "You have an unusually high affinity with ___."
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "the savage Harpies"
+                ],
+                "BiogText": [
+                    [
+                        "the wild harpies from the islands",
+                        "speak the Harpie tongue"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "5*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the simple Giants"
+                ],
+                "BiogText": [
+                    [
+                        "the giants from a nearby mountain",
+                        "converse with the Giants"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "6*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the glorious Dragons"
+                ],
+                "BiogText": [
+                    [
+                        "the small dragons who are kin to the Wyrm",
+                        "Akatosh"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "7*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the immodest Nymphs"
+                ],
+                "BiogText": [
+                    [
+                        "the shy nymphs from a nearby lake",
+                        "speak somewhat with Nymphs"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "8*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the infernal Daedra"
+                ],
+                "BiogText": [
+                    [
+                        "the daedra from the plane of Oblivion",
+                        "speak some words of Daedric"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "9*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the bucolic Spriggans"
+                ],
+                "BiogText": [
+                    [
+                        "the strange spriggan from the woodland",
+                        "converse with the Spriggan"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "10*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the primitive Centaurs"
+                ],
+                "BiogText": [
+                    [
+                        "the half-man half-horse centaurs",
+                        "talk with Centaurs"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "11*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the mischevious Imps"
+                ],
+                "BiogText": [
+                    [
+                        "the mischevious imps of Oblivion",
+                        "talk (a bit!) with Imps"
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "12*+3"
+                ]
+            }
+        ]
+    },
+    {
+        "QuestType": 0,
+        "Question": [
+            "As an adolescent, you fell madly in$love for the son/daughter%of ___"
+        ],
+        "Answers": [
+            {
+                "Answer": [
+                    "the near Tavern's owner."
+                ],
+                "BiogText": [
+                    [
+                        ""
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "2*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the town's smith"
+                ],
+                "BiogText": [
+                    [
+                        ""
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "35*+3",
+                    "36*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the local Governor"
+                ],
+                "BiogText": [
+                    [
+                        ""
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "1*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a retired highwayman"
+                ],
+                "BiogText": [
+                    [
+                        ""
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "33*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a wandering merchant"
+                ],
+                "BiogText": [
+                    [
+                        ""
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "14*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "the captain of the local militia"
+                ],
+                "BiogText": [
+                    [
+                        ""
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "38*+3"
+                ]
+            },
+            {
+                "Answer": [
+                    "a well-known Mages Guild member"
+                ],
+                "BiogText": [
+                    [
+                        ""
+                    ]
+                ],
+                "Effect": [
+                    3
+                ],
+                "EffectDetails":[
+                    "41*+3"
+                ]
+            }
+        ]
+    }
+]
