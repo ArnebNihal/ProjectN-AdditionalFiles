@@ -1,0 +1,219 @@
+{
+    "GeneralBiogs":[
+        "You were born in %lq4 %bht,*located in the region of %lq3,*in %lq1 %lq2",
+        "Or so you were told, since you were just a baby*when you left your home.*You learned much later that your parents %lq5.*",
+        "However your permanence there was short-lived:*when you were no more than a child, your parents %lq5,*",
+        "You were in your teens when your parents %lq5.*",
+        "When you were almost twenty, your parents %lq5.*"
+    ],
+    "QuestionBiogs":[
+        {
+            "Standard":[
+                "You don't remember if it was your mother or father who first*used that nickname, but you do remember that you earned it*thanks to your early %q1 skills."
+            ],
+            "Orphan":[
+                "You think that before they learned your name, the kids in the*orphanage referred to you as \"the one that can %q2,\" a sort of certificate of esteem that you carried with you throughout your childhood years."
+            ],
+            "WithUncles":[
+                "You think that before they learned your name, the kids in the*neighbourhood referred to you as \"the one that's so good*at %q1,\" a sort of certificate of esteem that you carried with you throughout your childhood years."
+            ]
+        },
+        {
+            "Standard":[
+                "As a child, you clearly remember being the best of your ragged gang*at %q1, which made you somehow very proud."
+            ],
+            "Orphan":[
+                "As a child, you clearly remember being the best of your ragged gang*at %q1, which made you somehow very proud."
+            ],
+            "WithUncles":[
+                "As a child, you clearly remember being the best of your ragged gang*at %q1, which made you somehow very proud."
+            ]
+        },
+        {
+            "Standard":[
+                "Although normally healthy for a kid of your age, you always %q1."
+            ],
+            "Orphan":[
+                "Although normally healthy for a kid of your age, you always %q1."
+            ],
+            "WithUncles":[
+                "Although normally healthy for a kid of your age, you always %q1."
+            ]
+        },
+        {
+            "Standard":[
+                "There was that time when your parents had a heated argument*because your mother felt it was vitally important*that you start studying the basics of %q1. \"*What need does a child have of these notions?\"*you remember your father asking, more amused than upset.*\"You know the world we live in!\" your mother retorted,*always determined at every opportunity. \"The kid will need it sooner than you think,*no matter what you or I do to avoid it.\"*Like so many other times, she had her way."
+            ],
+            "Orphan":[
+                "You weren't much more than a kid when you decided that, being alone in life, you had*to learn the basics of %q1.*Although not completely sure why, you were quite confident*that knowledge would have proven invaluable sooner or later."
+            ],
+            "WithUncles":[
+                ""
+            ]
+        },
+        {
+            "Standard":[
+                "You weren't much more than a boy when you decided that you had*to learn the basics of %q1.*Although your parents considered it a strange decision, they still allowed you to pursue it."
+            ],
+            "Orphan":[
+                "You weren't much more than a boy when you decided that, being alone in life, you had*to learn the basics of %q1.*Although not completely sure why, you were quite confident*that knowledge would have proven invaluable sooner or later."
+            ],
+            "WithUncles":[
+                "You weren't much more than a boy when you decided that you had*to learn the basics of %q1.*Although your uncles considered it a strange decision, they still allowed you to pursue it."
+            ]
+        },
+        {
+            "Standard":[
+                "While it wasn't entirely unusual for you to receive a gift on your birthday, you'll never forget the time your father gave you %q1 when you turned ten. Your perplexed gaze was greeted by one of his sibylline statements: \"It will come in handy. Not now of course, but it will happen.\" You never understood if he really thought so, or if he had tried to hide a rushed gift in this way."
+            ],
+            "Orphan":[
+                "One day a boy who shared a small room with you and a dozen other orphans disappeared from the temple. You never found out if he escaped, was expelled or worse, but you remember that, rummaging under his straw mattress, you found %q1. You made sure to hide that unexpected loot better than the original owner had."
+            ],
+            "WithUncles":[
+                "While it wasn't entirely unusual for you to receive a gift on your birthday, you'll never forget the time your uncle gave you %q1 when you turned ten. Your perplexed gaze was greeted by one of his sibylline statements: \"It will come in handy. Not now of course, but it will happen.\" You never understood if he really thought so, or if he had tried to hide a rushed gift in this way."
+            ]
+        },
+        {
+            "Standard":[
+                "During those years, while your parents tended to the household affairs, you devoted yourself to %q2, shaping your character in unexpected ways."
+            ],
+            "Orphan":[
+                "During those years, between the orphanage's daily routines, you devoted yourself to %q2, shaping your character in unexpected ways."
+            ],
+            "WithUncles":[
+                "During those years, while your aunt and uncle managed the estate, you devoted yourself to %q2, shaping your character in unexpected ways."
+            ]
+        },
+        {
+            "Standard":[
+                "As a boy, you couldn't wait to have a few hours free to devote yourself to your favorite pastime: %q2. You still remember with nostalgia the afternoons spent at %q1."
+            ],
+            "Orphan":[
+                "As a boy, you couldn't wait to have a few hours free to devote yourself to your favorite pastime: %q2. You still remember with nostalgia the afternoons spent at %q1."
+            ],
+            "WithUncles":[
+                "As a boy, you couldn't wait to have a few hours free to devote yourself to your favorite pastime: %q2. You still remember with nostalgia the afternoons spent at %q1."
+            ]
+        },
+        {
+            "Standard":[
+                "As much as your parents permit, you dedicate your time to %q2, driven by personal ambition."
+            ],
+            "Orphan":[
+                "As much as your uncle's household allows, you dedicate your time to %q2, driven by personal ambition."
+            ],
+            "WithUncles":[
+                "As much as your means allow, you dedicate your time to %q2, driven by personal ambition."
+            ]
+        },
+        {
+            "Standard":[
+                "In your heart, you know you're truly at peace when %q1, though you keep this feeling mostly to yourself."
+            ],
+            "Orphan":[
+                "Away from your uncle's watchful eye, you find your deepest comfort %q1, though you keep this feeling mostly to yourself."
+            ],
+            "WithUncles":[
+                "In your quietest moments, you find your true peace %q1, though you keep this feeling mostly to yourself."
+            ]
+        },
+        {
+            "Standard":[
+                "Though your mother's remedies have helped, you have the most trouble %q1, a weakness that has shaped many of your choices."
+            ],
+            "Orphan":[
+                "Despite your uncle's many attempted cures, you have the most trouble %q1, a weakness that has shaped many of your choices."
+            ],
+            "WithUncles":[
+                "Despite years of seeking remedies, you have the most trouble %q1, a weakness that has shaped many of your choices."
+            ]
+        },
+        {
+            "Standard":[
+                "While your parents believed you were running errands, scrounging through an alley, you came upon %q1, a discovery you've kept secret ever since."
+            ],
+            "Orphan":[
+                "Far from your aunt's scrutinizing gaze, scrounging through an alley, you came upon %q1, a discovery you've kept secret ever since."
+            ],
+            "WithUncles":[
+                "During your daily wanderings, scrounging through an alley, you came upon %q1, a discovery you've kept secret ever since."
+            ]
+        },
+        {
+            "Standard":[
+                "After months of diligent labor, you have %q1, a tidy sum your father has been pressuring you to invest."
+            ],
+            "Orphan":[
+                "Despite your aunt's skepticism, after months of diligent labor, you have %q1, a tidy sum you've been carefully hoarding."
+            ],
+            "WithUncles":[
+                "Through your own initiative and hard work, you have %q1, a tidy sum you've been carefully hoarding."
+            ]
+        },
+        {
+            "Standard":[
+                "PLACEHOLDER"
+            ],
+            "Orphan":[
+                "PLACEHOLDER"
+            ],
+            "WithUncles":[
+                "PLACEHOLDER"
+            ]
+        }
+    ],
+    "BiogParts":[
+        "the Imperial province of",
+        "the Akaviri area of",
+        "the Aldmeris area of",
+        "the frozen land of",
+        "the remote land of",
+        "the land of",
+        "the Yokudan area of",
+        "the archipelago of",
+        "",
+        "",
+        "%bhp",
+        "%bhp",
+        "%bhp",
+        "%bhp",
+        "%bhp",
+        "%bhp",
+        "%bhp",
+        "%bhp",
+        "%bhp",
+        "",
+        "%bhr",
+        "%bhr",
+        "%bhr",
+        "%bhr",
+        "%bhr",
+        "%bhr",
+        "%bhr",
+        "%bhr",
+        "%bhr",
+        "",
+        "a big town called",
+        "a medium-sized hamlet called",
+        "a small village called",
+        "an isolated farm known as",
+        "a tiny settlement grown around the",
+        "a tiny settlement grown around the",
+        "one of the many houses around the",
+        "a solitary shack in the middle of nowhere, known as",
+        "",
+        "",
+        "resolved to move to a distant land to pursue their careers,*and you three started a new life in*the bustling city of %bmt, in the region of %bmr, in %bmp*.",
+        "had to flee their home, persecuted by the",
+        "died during an expedition that took a wrong turn, and you spent*the rest of your childhood in the orphanage*of the Stendarran temple of %bmt in %bmr*",
+        "sent you to live with distant parents,*for reasons still unknown to you",
+        "decided, by mutual agreement, to send you to study at the %as in %bmt of %bmr.*",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "an adolescent",
+        "in your "
+    ]
+}
