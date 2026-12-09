@@ -1329,6 +1329,9 @@
                     ]
                 ],
                 "Effect": [
+                    2,
+                    2,
+                    2,
                     2
                 ],
                 "EffectDetails":[
@@ -3686,6 +3689,7 @@
                     ]
                 ],
                 "Effect": [
+                    3,
                     3
                 ],
                 "EffectDetails":[
