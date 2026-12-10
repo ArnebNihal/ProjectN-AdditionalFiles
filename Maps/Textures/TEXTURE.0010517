@@ -1,0 +1,351 @@
+{
+    "fileHeader": {
+        "Position": 0,
+        "RecordCount": 13,
+        "Name": "Light Armours Boots - Female",
+        "TextureWidth": 61,
+        "TextureHeight": 19
+    },
+    "recordHeader": [
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        }        
+    ],
+    "record": [
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 229,
+            "OffsetY": 142,
+            "Width": 61,
+            "Height": 42,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 1,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        },
+        {
+            "Position": 0,
+            "OffsetX": 229,
+            "OffsetY": 143,
+            "Width": 60,
+            "Height": 41,
+            "Compression": 0,
+            "RecordSize": 952,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 0,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null
+            ]
+        }
+    ]
+}

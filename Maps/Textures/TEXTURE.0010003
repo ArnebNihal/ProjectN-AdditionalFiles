@@ -1,0 +1,1637 @@
+{
+    "fileHeader": {
+        "Position": 0,
+        "RecordCount": 56,
+        "Name": "Rideable Heads",
+        "TextureWidth": 100,
+        "TextureHeight": 100
+    },
+    "recordHeader": [
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        },
+        {
+            "Position": 0,
+            "Type1": 0,
+            "RecordPosition": 0,
+            "Type2": 0,
+            "Unknown1": 0,
+            "NullValue1": 0
+        }
+    ],
+    "record": [
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 104,
+            "Height": 159,
+            "Compression": 0,
+            "RecordSize": 16536,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 104,
+            "Height": 159,
+            "Compression": 0,
+            "RecordSize": 16536,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 104,
+            "Height": 159,
+            "Compression": 0,
+            "RecordSize": 16536,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 104,
+            "Height": 159,
+            "Compression": 0,
+            "RecordSize": 16536,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 104,
+            "Height": 159,
+            "Compression": 0,
+            "RecordSize": 16536,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "Position": 1,
+            "OffsetX": 100,
+            "OffsetY": 100,
+            "Width": 146,
+            "Height": 161,
+            "Compression": 0,
+            "RecordSize": 23506,
+            "DataOffset": 0,
+            "IsNormal": false,
+            "FrameCount": 4,
+            "Unknown1": 0,
+            "ScaleX": 0,
+            "ScaleY": 0,
+            "Frames": [
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    ]
+}
