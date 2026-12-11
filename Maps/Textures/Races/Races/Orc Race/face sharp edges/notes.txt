@@ -1,0 +1,1 @@
+To use the extra female head, rename it OrcPaperDollHeadsFemale.CIF_0-0.PNG (or any id you want to replace, like 2-0 or 5-0). If you use an id other than 0-0, you must also rename the xml must match the png's id.

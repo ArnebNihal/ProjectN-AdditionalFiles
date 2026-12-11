@@ -1,0 +1,21 @@
+{
+	"Src": "Breton",
+        "Name": "Imperial",
+	"DescriptionString":
+	[
+
+		"    Natives of the civilized, cosmopolitan province of",
+		"  Cyrodiil, they have proved to be shrewd diplomats and",
+		"  traders. They are skilled with heavy armor and in the",
+		"  social skills and tend to favor the warrior classes.",
+		"           Is your character to be an Imperial?"
+	],
+
+	"PaperDollBackground": "ImperialBackground.IMG",
+	"PaperDollBodyFemaleClothed": "ImperialFUnderwear.IMG",
+	"PaperDollBodyFemaleUnclothed": "ImperialFNude.IMG",
+	"PaperDollBodyMaleClothed": "ImperialMUnderwear.IMG",
+	"PaperDollBodyMaleUnclothed": "ImperialMNude.IMG",
+	"PaperDollHeadsFemale": "ImperialF.CIF",
+	"PaperDollHeadsMale": "ImperialM.CIF",
+}

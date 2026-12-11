@@ -1,0 +1,24 @@
+{
+	"Src": "Khajiit",
+        "Name": "Ohmes",
+	"DescriptionString":
+	[
+		"      Khajiit hail from the province of Elsweyr.",
+		"     You are part of a race of felines, extremely",
+		"  hardy, intelligent, and agile. Ohmes have taken to", 
+		"     painting their faces to more resemble their",
+		"   legendary feline cousins, the predatory cats that",
+		"               hunt the great desert.",
+		"Khajiit are on the whole excellent climbers, and adept in",
+		"              all the arts of the thief.",
+		"           Is your character to be an Ohmes?"
+	],
+
+	"PaperDollBackground": "OhmesBackground.IMG",
+	"PaperDollBodyFemaleClothed": "OhmesFUnderwear.IMG",
+	"PaperDollBodyFemaleUnclothed": "OhmesFNude.IMG",
+	"PaperDollBodyMaleClothed": "OhmesMUnderwear.IMG",
+	"PaperDollBodyMaleUnclothed": "OhmesMNude.IMG",
+	"PaperDollHeadsFemale": "OhmesF.CIF",
+	"PaperDollHeadsMale": "OhmesM.CIF",
+}

@@ -1,0 +1,474 @@
+
+		000:Solid Colors
+		001:Solid Colors
+		002:Desert Terrain Test
+		003:Desert Terrain Winter
+		004:Desert Terrain Rain
+		005:Steppes
+		006:Mosques
+		007:Desert Ruins
+		008:Desert Ruins
+		009:Desert Castle
+		010:Desert Castle
+		011:Desert Palace Interior
+		012:Desert City
+		013:Desert City
+		014:Desert City
+		015:Desert City
+		016:Desert City Interior
+		017:Desert City Walls
+		018:Desert City Walls
+		019:Desert Crypt
+		020:Desert Crypt
+		022:Desert Dungeons
+		023:Desert Dungeons
+		024:Desert Dungeons
+		025:Desert Dungeons
+		026:Desert Farm
+		027:Desert Farm with snow
+		028:Desert Farm interior
+		029:Desert fences with snow
+		030:Desert fences
+		031:Rooftop garden
+		033:Hedges
+		035:Desert Mages Guild
+		036:Desert Mages Guild with snow
+		037:Desert Mages Guild interior
+		038:Desert Manor
+		039:Desert Manor with snow
+		040:Desert Manor interior
+		041:Desert Marble floors
+		042:Desert Merchant homes
+		043:Desert Merchant homes with snow
+		044:Desert Merchant homes interior
+		045:Desert Mines
+		046:Desert Misc
+		047:Desert natural Caves
+		048:Desert Paintings
+		049:Generic Carpets
+		050:Ship Exteriors
+		053:Signs
+		054:Woodland Test
+		055:Banners
+		056:Dungeon Entrances
+		057:Tapestries
+		058:Tavern Exteriors
+		059:Tavern Exteriors with snow
+		058:Tavern Exteriors
+		059:Tavern Exteriors with snow
+		060:Tavern Interiors
+		061:Temple Exteriors
+		062:Temple Exteriors with snow
+		063:Temple Interiors
+		064:Desert Village
+		065:Desert Village with snow
+		066:Desert Village interior
+		067:Misc Wood Planks
+		068:Desert Sewer
+		069:Desert Roofs
+		070:Desert roofs with snow
+		071:Desert Store Interior
+		072:Desert Store Interior
+		073:Gravestone Fronts
+		074:Door Set
+		075:various Gables
+		076:various Gables with snow
+		077:more various Gables
+		079:Woodland City Special
+		080:Woodland City Special with snow
+		081:Desert Library Interior
+		082:Woodland City Special
+		083:Woodland City Special with snow
+		084:test dragon skin
+		085:base textures
+		086:misc textures
+		087:"Fireplaces Winrak silo"
+		088:Wagon
+		089:Hedge
+		090:Misc Furniture
+		091:Mills
+		092:Coffins, Organ
+		093:Torture Items
+		094:Misc textures
+		095:Dungeon Exit
+		097:Darkness creature corpses
+		098:Statues of Monsters
+		099:test gable
+		100:"temp E3 flats"
+		101:"temp E3 lights"
+		102:Mountain terrain
+		103:Mountain Terrain Winter
+		104:Mountain Terrain Rain
+		105:Underwater flats
+		106:Underwater Flats
+		107:Mountain Ruins
+		108:Mountain Ruins
+		109:Mountain Castle
+		110:Mountain Castle
+		111:Mountain Palace Interior
+		112:Mountain City
+		113:Mountain City
+		114:Mountain City
+		115:Mountain City
+		116:Mountain City Interior
+		117:Mountain City Walls
+		118:Mountain City Walls
+		119:Mountain Crypt
+		120:Mountain Crypt
+		121:Arches and Doorways
+		122:Mountain Dungeons
+		123:Mountain Dungeons
+		124:Mountain Dungeons
+		125:Mountain Dungeons
+		126:Mountain Farm
+		127:Mountain Farm with snow
+		128:Mountain Farm interior
+		129:Mountain fences with snow
+		130:Mountain fences
+		131:Direnni Tower Ext.
+		132:Direnni Tower Int.
+		133:Castle Llugwych Ext
+		134:Castle Llugwych Int.
+		135:Mountain Mages Guild
+		136:Mountain Mages Guild with snow
+		137:Mountain Mages Guild interior
+		138:Mountain Manor
+		139:Mountain Manor with snow
+		140:Mountain Manor interior
+		141:Mountain Marble floors
+		142:Mountain Merchant homes
+		143:Mountain Merchant homes with snow
+		144:Mountain Merchant homes interior
+		145:Mountain Mines
+		146:Archway textures
+		147:Mountain natural Caves
+		148:Mountain Paintings
+		149:Shedungent Ext.
+		150:Shedungent Int.
+		151:Woodborne Hall Ext.
+		152:Woodborne Hall Int.
+		153:Lysandus Tomb
+		154:Orsinium Ext.
+		155:Orsinium Int.
+		156:Scourg Ext.
+		157:Scourg Int.
+		158:MountainTavern Exteriors
+		159:MountainTavern Exteriors with snow
+		160:MountainTavern Interiors
+		161:MountainTemple Exteriors
+		162:MountainTemple Exteriors with snow
+		163:MountainTemple Interiors
+		164:Mountain Village
+		165:Mountain Village with snow
+		166:Mountain Village interior
+		167:Archway Textures II
+		168:Mountain Sewer
+		169:Mountain Roofs
+		170:Mountain Building's Roof with Snow
+		171:Barn Interior
+		172:Barn Exterior
+		173:Barn Exterior with Snow
+		174:Door Set
+		175:Daedra Lords
+		176:Dark Brothers
+		177:Mages
+		178:Necromancers
+		179:Witches
+		180:Courtiers
+		181:Temple People
+		182:Common People
+		183:Nobles
+		184:Common People II
+		185:"test noble replace"
+		186:"Test Big Flats"
+		190:Lights
+		194:Kludge Swamp
+		195:Kludge Town
+		197:Kludge Town
+		198:Kludge Art
+		199:Dungeon/Quest Features
+		200:House Furnishings
+		201:Animals
+		202:Art
+		203:Buildings
+		204:Clothing
+		205:Container
+		206:Death
+		207:Equipment
+		208:Exotica
+		209:Library
+		210:Lights
+		211:Miscellaneous
+		212:Outdoor
+		213:Plants
+		214:Tools
+		215:Town People
+		216:Treasure
+		217:Farm People
+		218:Pots and Pans
+		233:female Weapons
+		234:male Weapons
+		235:Female (Argonian or Khajit) Clothes
+		236:Female Elf Clothes
+		237:Female Human Clothes
+		238:Female (Argonian or Khajit) Clothes
+		239:Male (Argonian or Khajit) Clothes
+		240:Male Elf Clothes
+		241:Male Human Clothes
+		242:Male (Argonian or Khajit) Clothes
+		235:Female (Argonian or Khajit) Armor
+		236:Female Elf Armor
+		237:Female Human Armor
+		238:Female (Argonian or Khajit) Armor
+		239:Male (Argonian or Khajit) Armor
+		240:Male Elf Armor
+		241:Male Human Armor
+		242:Male (Argonian or Khajit) Armor
+		253:Dungeon Decor Items
+		254:Ingredients
+		255:Rat
+		256:Imp
+		257:Spriggan
+		258:Giant Bat
+		259:Bear
+		260:Tiger
+		261:Spider
+		262:Orc
+		263:Centaur
+		264:Werewolf
+		265:Nymph
+		266:Slaughterfish
+		267:Orc Sergeant
+		268:Harpy
+		269:Wereboar
+		270:Skeleton
+		271:Giant
+		272:Zombie
+		273:Ghost
+		274:Mummy
+		275:Scorpion
+		276:Orc Shaman
+		277:Gargoyle
+		278:Wraith
+		279:Orc Warlord
+		280:Frost Daedra
+		281:Fire Daedra
+		282:Daedroth
+		283:Vampire?? see 299
+		284:Daedra Seducer
+		285:Vampire Ancient
+		286:Daedra Lord
+		287:Lich
+		288:Ancient Lich
+		289:Dragonling?? see 295
+		290:Fire Atronach
+		291:Iron Atronach
+		292:Flesh Atronach
+		293:Ice Atronach
+		295:Dragonling?? see 289
+		296:Dreugh
+		297:Lamia
+		298:specials?? (10 items)
+		299:Vampire?? see 283
+		300:Cave Formations
+		301:Crops
+		305:Water Monster Corpses
+		306:Undead Corpses
+		302:Temperate Terrain
+		303:Woodland Terrain with snow
+		304:Woodland Terrain with rain
+		307:Woodland Ruins
+		308:Woodland Ruins with snow
+		309:Woodland Castle
+		310:Woodland Castle
+		311:Woodland Palace Interior
+		312:Woodland City A
+		313:Woodland City A with snow
+		314:Woodland City B
+		315:Woodland City B with snow
+		316:Woodland City interior
+		317:Woodland City Walls
+		318:Woodland City (with snow??)
+		319:Woodland Crypt
+		320:Woodland Crypt
+		321:Arches and doorways
+		322:Woodland Dungeons
+		323:Woodland Dungeons
+		324:Woodland Dungeons
+		325:Woodland Dungeons
+		326:Woodland Farm
+		327:Woodland Farm with snow
+		328:Woodland Farm interior
+		329:Woodland fences with snow
+		330:Woodland fences
+		331:Dungeon Entrances(ruin)
+		332:Temp Big Doors
+		333:Store/tavern signs
+		334:Daggerfall People
+		335:Woodland Mages Guild
+		336:Woodland Mages Guild with snow
+		337:Woodland Mages Guild interior
+		338:Woodland Manor
+		339:Woodland Manor with snow
+		340:Woodland Manor interior
+		341:Woodland Marble floors
+		342:Woodland Merchant homes
+		343:Woodland Merchant homes with snow
+		344:Woodland Merchant homes interior
+		345:Woodland Mines
+		346:Wayrest People
+		347:Woodland natural Caves
+		348:Woodland Paintings
+		349:Daggerfall Exterior
+		350:Daggerfall Interior
+		351:Wayrest Exterior
+		352:Wayrest Interior
+		353:Sentinel Exterior
+		354:Sentinel Interior
+		355:Mantellan Crux Interior
+		356:Mantellan Crux Fire
+		357:Sentinel People
+		358:Tavern Exteriors
+		359:Tavern Exteriors with snow
+		360:Tavern Interiors
+		361:Temple Exteriors
+		362:Temple Exteriors with snow
+		363:Temple Interiors
+		364:Woodland Village
+		365:Woodland Village with snow
+		366:Woodland Village interior
+		368:Woodland Sewer
+		369:Woodland Roofs
+		370:Woodland roofs with snow
+		371:Misc. Mantellan
+		372:Extra Marbles
+		373:Door Set
+		375:Fire Spell effects
+		376:Frost Spell effects
+		377:Poison Spell effects
+		378:Shock Spell effects
+		379:Magic Spell effects
+		380:Blood and Gore
+		381:Male Redguard
+		382:Male Redguard
+		383:Male Redguard
+		384:Male Redguard
+		385:Male Breton
+		386:Male Nord
+		387:Male Nord
+		388:Male Nord
+		389:Male Nord
+		390:Male Nord
+		391:monc??
+		392:Female Nord
+		393:Female Nord
+		394:sailor
+		395:Female redguard
+		396:Female redguard
+		397:Female redguard
+		398:Female redguard
+		399:Guard
+		400:Daedra Corpses
+		401:Animal Corpses
+		402:Swamp terrain
+		403:Swamp Terrain Winter
+		404:Swamp Terrain Rain
+		405:Atronach corpses
+		406:Daylight creature corpses
+		407:Swamp Ruins
+		408:Swamp Ruins
+		409:Swamp Castle
+		410:Swamp Castle
+		411:Swamp Palace Interior
+		412:Swamp City
+		413:Swamp City
+		414:Swamp City
+		415:Swamp City
+		416:Swamp City Interior
+		417:Swamp City Walls
+		418:Swamp City Walls
+		419:Swamp Crypt
+		420:Swamp Crypt
+		422:Swamp Dungeons
+		423:Swamp Dungeons
+		424:Swamp Dungeons
+		425:Swamp Dungeons
+		426:Swamp Farm
+		427:Swamp Farm with snow
+		428:Swamp Farm interior
+		429:Swamp fences with snow
+		430:Swamp fences
+		431:Mantellan Crux Chest
+		432:Male Artifacts
+		433:Female Artifacts
+		434:Childguard Blood and Gore
+		435:Swamp Mages Guild
+		436:Swamp Mages Guild with snow
+		437:Swamp Mages Guild interior
+		438:Swamp Manor
+		439:Swamp Manor with snow
+		440:Swamp Manor interior
+		441:Swamp Marble floors
+		442:Swamp Merchant homes
+		443:Swamp Merchant homes with snow
+		444:Swamp Merchant homes interior
+		445:Swamp Mines
+		446:Direnni test set
+		447:Swamp natural Caves
+		448:Swamp Paintings
+		449:Generic tapestries
+		450:Generic Banners
+		451:female nord
+		452:female nord
+		453:female breton
+		454:female breton
+		455:female breton
+		456:female breton
+		457:bear
+		458:Swamp Tavern Exteriors
+		459:Swamp Tavern Exteriors with snow
+		460:Swamp Tavern Interiors
+		461:Swamp Temple Exteriors
+		462:Swamp Temple Exteriors with snow
+		463:Swamp Temple Interiors
+		464:Swamp Village
+		465:Swamp Village with snow
+		466:Swamp Village interior
+		467:Totem Holder
+		468:Swamp Sewer
+		469:Swamp Roofs
+		470:Swamp Roof with Snow
+		473:Lysandus
+		474:Door Set
+		475:Fighter Mage
+		476:Fighter Mage
+		477:Fighter Mage
+		478:Fighter Mage
+		479:Fighter Thief
+		480:Heavy Thief
+		481:Light Fighter
+		483:Light Thief
+		484:Light Thief
+		485:Normal Mage
+		486:Normal Mage
+		487:Medium Fighter
+		488:Medium Fighter
+		489:Thief Mage
+		490:Thief Mage
+		491:Female Heavy Horse
+		492:Male Heavy Horse
+		493:Female Medium Horse
+		494:Male Medium Horse
+		495:Female Light Horse
+		500:Rain Forest
+		501:Sub_Tropical
+		502:Swamp
+		503:Desert
+		504:Temperate Woodland
+		505:Snow Woodland
+		506:Woodland Hills
+		507:Snow Woodland hills
+		508:Haunted Woodland
+		509:Snow Haunted Woodland
+		510:mountains
+		511:Snow Mountains

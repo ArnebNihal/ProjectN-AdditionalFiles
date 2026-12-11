@@ -1,0 +1,47 @@
+{
+    "ModTitle": "Imperial Race",
+    "ModVersion": "1.0",
+    "ModAuthor": "WilhelmBlack",
+    "ContactInfo": "Lysandu's Tomb Discord",
+    "DFUnity_Version": "1.1.0",
+    "ModDescription": "The Nine and the Empire, citizen.",
+    "GUID": "64fc6c2a-7add-46cf-aded-5dfc7d0e11c9",
+    "Files": [
+        "Assets/Game/Mods/Imperial Race/Imperial.Race.json",
+        "Assets/Game/Mods/Imperial Race/Imperial Race.dfmod.json",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_8-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_7-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_8-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_7-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialFVampire.CIF.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_6-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_1-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_9-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_9-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_3-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_4-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_0-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_4-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_1-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_5-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_2-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_6-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_0-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_5-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialMVampire.CIF.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialM.CIF_3-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/CifRci/ImperialF.CIF_2-0.png",
+        "Assets/Game/Mods/Imperial Race/Texture/Img/ImperialFUnderwear.IMG.png",
+        "Assets/Game/Mods/Imperial Race/Texture/Img/ImperialBackground.IMG.png",
+        "Assets/Game/Mods/Imperial Race/Texture/Img/ImperialFNude.IMG.png",
+        "Assets/Game/Mods/Imperial Race/Texture/Img/ImperialMNude.IMG.png",
+        "Assets/Game/Mods/Imperial Race/Texture/Img/ImperialMUnderwear.IMG.png"
+    ],
+    "Dependencies": [
+        {
+            "Name": "races framework redone",
+            "IsOptional": false,
+            "IsPeer": false
+        }
+    ]
+}
