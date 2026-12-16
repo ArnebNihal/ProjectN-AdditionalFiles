@@ -1,0 +1,65 @@
+{
+  "format": "projectn-world-build",
+  "version": 2,
+  "generated": "2026-12-16T11:23:56.609782+00:00",
+  "source": {
+    "size": [
+      6460,
+      4992
+    ],
+    "files": {
+      "political": {
+        "path": "source/political/new_political.png",
+        "sha256": "29912507a1fb4d83e21b81ef442e5ab97d71b7ffe9dd2af961a7561ea71d1343"
+      },
+      "climate": {
+        "path": "source/climate/New_Biomes.png",
+        "sha256": "27856d99e675010aa47d80c6f3062e6d890d0e035f2f691976ae169cf0743ffa"
+      },
+      "heightmap": {
+        "path": "source/heightmap/HoN_Tamriel_v3.png",
+        "sha256": "51372ae007aa4051bccb06acd76983092f537a2513b6b84fec5059f772ce6c59"
+      }
+    }
+  },
+  "legends": {
+    "political": {
+      "path": "source/political/political_legend.csv",
+      "sha256": "be8fe9daf07fd2526ca5c5f126a4f72d108337a4b8e6b8b97ff02aef6577ddd6"
+    },
+    "climate": {
+      "path": "source/climate/climate_legend.csv",
+      "sha256": "125ccbde0af268e9c2ed1ecde67a45a44b0ccdcbe49c23cc84d104e3caa3cdf1"
+    }
+  },
+  "target": {
+    "size": [
+      6464,
+      4992
+    ],
+    "tile_dim": 64,
+    "tiles_x": 101,
+    "tiles_y": 78,
+    "tiles": 7878,
+    "pad": {
+      "right": 4,
+      "bottom": 0
+    }
+  },
+  "outputs": {
+    "tiles_dir": "work/maps_6464x4992/Tiles",
+    "locations_dir": "work/maps_6464x4992/Locations",
+    "heightmap": "work/heightmap_6464x4992.png",
+    "map_dict": "work/maps_6464x4992/mapDict.json",
+    "world_data": "work/maps_6464x4992/WorldData.json",
+    "overviews": "work/maps_6464x4992/Overviews"
+  },
+  "counts": {
+    "woods": 7878,
+    "woodsLarge": 7878,
+    "politic": 7878,
+    "climate": 7878,
+    "locations": 7878,
+    "regions": 371
+  }
+}
