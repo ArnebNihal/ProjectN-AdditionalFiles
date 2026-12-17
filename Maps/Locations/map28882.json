@@ -1,1 +1,1 @@
-{"Name": "28882", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28882","LocationCount":1,"MapNames":["Zareth M'Kai"],"MapTable":[{"MapId":117712769,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":168}],"MapIdLookup":{"117712769":0},"MapNameLookup":{"Zareth M'Kai":0},"Locations":[]}

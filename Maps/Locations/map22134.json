@@ -1,1 +1,1 @@
-{"Name": "22134", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"22134","LocationCount":1,"MapNames":["Cul Aloue"],"MapTable":[{"MapId":91245192,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":91}],"MapIdLookup":{"91245192":0},"MapNameLookup":{"Cul Aloue":0},"Locations":[]}

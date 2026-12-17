@@ -1,1 +1,1 @@
-{"Name": "25067", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25067","LocationCount":1,"MapNames":["Moonguard"],"MapTable":[{"MapId":102857309,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":138}],"MapIdLookup":{"102857309":0},"MapNameLookup":{"Moonguard":0},"Locations":[]}

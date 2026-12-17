@@ -1,1 +1,1 @@
-{"Name": "24235", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"24235","LocationCount":2,"MapNames":["Wind Keep","Duncreigh"],"MapTable":[{"MapId":99644136,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":69},{"MapId":99779199,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":73}],"MapIdLookup":{"99644136":0,"99779199":1},"MapNameLookup":{"Wind Keep":0,"Duncreigh":1},"Locations":[]}

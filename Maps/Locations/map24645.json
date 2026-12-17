@@ -1,1 +1,1 @@
-{"Name": "24645", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"24645","LocationCount":1,"MapNames":["Phrygias"],"MapTable":[{"MapId":101668950,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":54}],"MapIdLookup":{"101668950":0},"MapNameLookup":{"Phrygias":0},"Locations":[]}

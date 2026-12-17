@@ -1,1 +1,1 @@
-{"Name": "28028", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28028","LocationCount":1,"MapNames":["Ramoaweyn"],"MapTable":[{"MapId":114903301,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":204}],"MapIdLookup":{"114903301":0},"MapNameLookup":{"Ramoaweyn":0},"Locations":[]}

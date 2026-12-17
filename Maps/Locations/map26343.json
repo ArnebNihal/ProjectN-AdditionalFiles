@@ -1,1 +1,1 @@
-{"Name": "26343", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"26343","LocationCount":1,"MapNames":["Kozanset"],"MapTable":[{"MapId":108610670,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":110}],"MapIdLookup":{"108610670":0},"MapNameLookup":{"Kozanset":0},"Locations":[]}

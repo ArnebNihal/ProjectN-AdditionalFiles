@@ -1,1 +1,1 @@
-{"Name": "30976", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30976","LocationCount":1,"MapNames":["F'argomsidila"],"MapTable":[{"MapId":126948521,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":187}],"MapIdLookup":{"126948521":0},"MapNameLookup":{"F'argomsidila":0},"Locations":[]}

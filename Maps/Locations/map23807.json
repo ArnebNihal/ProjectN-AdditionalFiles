@@ -1,1 +1,1 @@
-{"Name": "23807", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"23807","LocationCount":1,"MapNames":["Koegria"],"MapTable":[{"MapId":98401344,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":89}],"MapIdLookup":{"98401344":0},"MapNameLookup":{"Koegria":0},"Locations":[]}

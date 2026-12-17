@@ -1,1 +1,1 @@
-{"Name": "30151", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30151","LocationCount":1,"MapNames":["Danobia"],"MapTable":[{"MapId":123654753,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":166}],"MapIdLookup":{"123654753":0},"MapNameLookup":{"Danobia":0},"Locations":[]}

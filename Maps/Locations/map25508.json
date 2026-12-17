@@ -1,1 +1,1 @@
-{"Name": "25508", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25508","LocationCount":1,"MapNames":["Utostros"],"MapTable":[{"MapId":103803780,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":210}],"MapIdLookup":{"103803780":0},"MapNameLookup":{"Utostros":0},"Locations":[]}

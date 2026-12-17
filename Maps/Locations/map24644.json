@@ -1,1 +1,1 @@
-{"Name": "24644", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"24644","LocationCount":2,"MapNames":["Trowbridge","Fairtree"],"MapTable":[{"MapId":101047690,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":51},{"MapId":100345481,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":52}],"MapIdLookup":{"101047690":0,"100345481":1},"MapNameLookup":{"Trowbridge":0,"Fairtree":1},"Locations":[]}

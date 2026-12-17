@@ -1,1 +1,1 @@
-{"Name": "23814", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"23814","LocationCount":1,"MapNames":["Black Wastes"],"MapTable":[{"MapId":98509850,"Latitude":0,"Longitude":0,"LocationType":2,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":72}],"MapIdLookup":{"98509850":0},"MapNameLookup":{"Black Wastes":0},"Locations":[]}

@@ -1,1 +1,1 @@
-{"Name": "25502", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25502","LocationCount":1,"MapNames":["Satakalaam"],"MapTable":[{"MapId":104154523,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":173}],"MapIdLookup":{"104154523":0},"MapNameLookup":{"Satakalaam":0},"Locations":[]}

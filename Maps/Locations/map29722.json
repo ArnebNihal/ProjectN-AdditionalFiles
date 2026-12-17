@@ -1,1 +1,1 @@
-{"Name": "29722", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"29722","LocationCount":1,"MapNames":["Irk"],"MapTable":[{"MapId":121979815,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":130}],"MapIdLookup":{"121979815":0},"MapNameLookup":{"Irk":0},"Locations":[]}

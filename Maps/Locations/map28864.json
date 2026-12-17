@@ -1,1 +1,1 @@
-{"Name": "28864", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28864","LocationCount":1,"MapNames":["Pothago"],"MapTable":[{"MapId":117657658,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":103}],"MapIdLookup":{"117657658":0},"MapNameLookup":{"Pothago":0},"Locations":[]}

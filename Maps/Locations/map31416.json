@@ -1,1 +1,1 @@
-{"Name": "31416", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"31416","LocationCount":1,"MapNames":["Murahd"],"MapTable":[{"MapId":129083284,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":28}],"MapIdLookup":{"129083284":0},"MapNameLookup":{"Murahd":0},"Locations":[]}

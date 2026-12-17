@@ -1,1 +1,1 @@
-{"Name": "23812", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"23812","LocationCount":1,"MapNames":["Ain-Kolur"],"MapTable":[{"MapId":96808193,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":142}],"MapIdLookup":{"96808193":0},"MapNameLookup":{"Ain-Kolur":0},"Locations":[]}

@@ -1,1 +1,1 @@
-{"Name": "25912", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25912","LocationCount":1,"MapNames":["Stocklech"],"MapTable":[{"MapId":105639191,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":222}],"MapIdLookup":{"105639191":0},"MapNameLookup":{"Stocklech":0},"Locations":[]}

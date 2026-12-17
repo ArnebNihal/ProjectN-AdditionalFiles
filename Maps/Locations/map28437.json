@@ -1,1 +1,1 @@
-{"Name": "28437", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28437","LocationCount":1,"MapNames":["Tulune"],"MapTable":[{"MapId":116252919,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":37}],"MapIdLookup":{"116252919":0},"MapNameLookup":{"Tulune":0},"Locations":[]}

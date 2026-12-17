@@ -1,1 +1,1 @@
-{"Name": "28444", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28444","LocationCount":1,"MapNames":["Anteliiga"],"MapTable":[{"MapId":117522739,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":196}],"MapIdLookup":{"117522739":0},"MapNameLookup":{"Anteliiga":0},"Locations":[]}

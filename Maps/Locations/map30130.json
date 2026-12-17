@@ -1,1 +1,1 @@
-{"Name": "30130", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30130","LocationCount":1,"MapNames":["Albon-Gora"],"MapTable":[{"MapId":123842465,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":214}],"MapIdLookup":{"123842465":0},"MapNameLookup":{"Albon-Gora":0},"Locations":[]}

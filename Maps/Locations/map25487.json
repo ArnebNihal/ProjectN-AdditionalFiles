@@ -1,1 +1,1 @@
-{"Name": "25487", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25487","LocationCount":1,"MapNames":["Ykalon"],"MapTable":[{"MapId":105287883,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":46}],"MapIdLookup":{"105287883":0},"MapNameLookup":{"Ykalon":0},"Locations":[]}

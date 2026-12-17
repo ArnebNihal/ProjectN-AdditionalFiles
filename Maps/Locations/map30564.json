@@ -1,1 +1,1 @@
-{"Name": "30564", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30564","LocationCount":1,"MapNames":["Shrurkursidila"],"MapTable":[{"MapId":125058576,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":180}],"MapIdLookup":{"125058576":0},"MapNameLookup":{"Shrurkursidila":0},"Locations":[]}

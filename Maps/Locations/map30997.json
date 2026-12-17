@@ -1,1 +1,1 @@
-{"Name": "30997", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30997","LocationCount":1,"MapNames":["Ubi-Lajjocconu"],"MapTable":[{"MapId":127327941,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":29}],"MapIdLookup":{"127327941":0},"MapNameLookup":{"Ubi-Lajjocconu":0},"Locations":[]}

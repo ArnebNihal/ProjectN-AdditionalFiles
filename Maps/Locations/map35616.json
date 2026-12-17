@@ -1,1 +1,1 @@
-{"Name": "35616", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"35616","LocationCount":1,"MapNames":["Gonfalon Bay"],"MapTable":[{"MapId":146556206,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":193}],"MapIdLookup":{"146556206":0},"MapNameLookup":{"Gonfalon Bay":0},"Locations":[]}

@@ -1,1 +1,1 @@
-{"Name": "27601", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"27601","LocationCount":1,"MapNames":["Sentinel"],"MapTable":[{"MapId":113309510,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":1}],"MapIdLookup":{"113309510":0},"MapNameLookup":{"Sentinel":0},"Locations":[]}

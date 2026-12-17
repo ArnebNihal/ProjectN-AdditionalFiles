@@ -1,1 +1,1 @@
-{"Name": "28019", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28019","LocationCount":1,"MapNames":["Deerbridge Hollow"],"MapTable":[{"MapId":115145836,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":17}],"MapIdLookup":{"115145836":0},"MapNameLookup":{"Deerbridge Hollow":0},"Locations":[]}

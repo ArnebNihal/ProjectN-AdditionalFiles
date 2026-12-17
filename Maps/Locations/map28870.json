@@ -1,1 +1,1 @@
-{"Name": "28870", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28870","LocationCount":1,"MapNames":["Ogre's Bluff Oasis"],"MapTable":[{"MapId":118819363,"Latitude":0,"Longitude":0,"LocationType":2,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":202}],"MapIdLookup":{"118819363":0},"MapNameLookup":{"Ogre's Bluff Oasis":0},"Locations":[]}

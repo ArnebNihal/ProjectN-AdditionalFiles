@@ -1,1 +1,1 @@
-{"Name": "30136", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30136","LocationCount":1,"MapNames":["Wadijgihjet"],"MapTable":[{"MapId":124166938,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":192}],"MapIdLookup":{"124166938":0},"MapNameLookup":{"Wadijgihjet":0},"Locations":[]}

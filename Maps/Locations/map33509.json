@@ -1,1 +1,1 @@
-{"Name": "33509", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"33509","LocationCount":1,"MapNames":["N'Gasta"],"MapTable":[{"MapId":137157607,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":30}],"MapIdLookup":{"137157607":0},"MapNameLookup":{"N'Gasta":0},"Locations":[]}

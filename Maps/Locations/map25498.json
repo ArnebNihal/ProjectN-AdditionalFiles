@@ -1,1 +1,1 @@
-{"Name": "25498", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25498","LocationCount":1,"MapNames":["Woodborne Hall"],"MapTable":[{"MapId":103722117,"Latitude":0,"Longitude":0,"LocationType":7,"DungeonType":11,"Discovered":true,"Key":0,"LocationId":10}],"MapIdLookup":{"103722117":0},"MapNameLookup":{"Woodborne Hall":0},"Locations":[]}

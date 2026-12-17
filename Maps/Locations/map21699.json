@@ -1,1 +1,1 @@
-{"Name": "21699", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"21699","LocationCount":1,"MapNames":["Hoarfrost Downs"],"MapTable":[{"MapId":89110721,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":175}],"MapIdLookup":{"89110721":0},"MapNameLookup":{"Hoarfrost Downs":0},"Locations":[]}

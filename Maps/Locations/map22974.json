@@ -1,1 +1,1 @@
-{"Name": "22974", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"22974","LocationCount":1,"MapNames":["Murcien's Hamlet"],"MapTable":[{"MapId":94783027,"Latitude":0,"Longitude":0,"LocationType":1,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":76}],"MapIdLookup":{"94783027":0},"MapNameLookup":{"Murcien's Hamlet":0},"Locations":[]}

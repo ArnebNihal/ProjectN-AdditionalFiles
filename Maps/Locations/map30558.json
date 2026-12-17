@@ -1,1 +1,1 @@
-{"Name": "30558", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30558","LocationCount":1,"MapNames":["Arlimahera"],"MapTable":[{"MapId":125355271,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":191}],"MapIdLookup":{"125355271":0},"MapNameLookup":{"Arlimahera":0},"Locations":[]}

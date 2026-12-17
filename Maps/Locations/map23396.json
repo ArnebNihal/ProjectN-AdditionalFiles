@@ -1,1 +1,1 @@
-{"Name": "23396", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"23396","LocationCount":1,"MapNames":["Evermore"],"MapTable":[{"MapId":96754584,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":75}],"MapIdLookup":{"96754584":0},"MapNameLookup":{"Evermore":0},"Locations":[]}

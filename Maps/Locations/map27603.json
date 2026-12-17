@@ -1,1 +1,1 @@
-{"Name": "27603", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"27603","LocationCount":1,"MapNames":["Ayasofya"],"MapTable":[{"MapId":113012589,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":94}],"MapIdLookup":{"113012589":0},"MapNameLookup":{"Ayasofya":0},"Locations":[]}

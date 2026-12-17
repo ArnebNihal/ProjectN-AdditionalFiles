@@ -1,1 +1,1 @@
-{"Name": "28044", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28044","LocationCount":1,"MapNames":["Tahud"],"MapTable":[{"MapId":114418203,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":152}],"MapIdLookup":{"114418203":0},"MapNameLookup":{"Tahud":0},"Locations":[]}

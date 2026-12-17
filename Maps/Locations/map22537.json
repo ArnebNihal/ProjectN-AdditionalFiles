@@ -1,1 +1,1 @@
-{"Name": "22537", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"22537","LocationCount":1,"MapNames":["White Haven"],"MapTable":[{"MapId":92756453,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":62}],"MapIdLookup":{"92756453":0},"MapNameLookup":{"White Haven":0},"Locations":[]}

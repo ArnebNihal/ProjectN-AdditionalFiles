@@ -1,1 +1,1 @@
-{"Name": "23393", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"23393","LocationCount":1,"MapNames":["Frostbreak"],"MapTable":[{"MapId":95187916,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":84}],"MapIdLookup":{"95187916":0},"MapNameLookup":{"Frostbreak":0},"Locations":[]}

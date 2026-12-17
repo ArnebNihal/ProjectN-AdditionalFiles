@@ -1,1 +1,1 @@
-{"Name": "25911", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25911","LocationCount":2,"MapNames":["Westtry","Midmoth"],"MapTable":[{"MapId":106017217,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":48},{"MapId":106530393,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":220}],"MapIdLookup":{"106017217":0,"106530393":1},"MapNameLookup":{"Westtry":0,"Midmoth":1},"Locations":[]}

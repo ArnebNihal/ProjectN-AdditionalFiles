@@ -1,1 +1,1 @@
-{"Name": "30578", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30578","LocationCount":1,"MapNames":["Ragath"],"MapTable":[{"MapId":124978486,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":164}],"MapIdLookup":{"124978486":0},"MapNameLookup":{"Ragath":0},"Locations":[]}

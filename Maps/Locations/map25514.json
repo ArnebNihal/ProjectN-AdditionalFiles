@@ -1,1 +1,1 @@
-{"Name": "25514", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25514","LocationCount":1,"MapNames":["Dragon Gate"],"MapTable":[{"MapId":104641445,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":120}],"MapIdLookup":{"104641445":0},"MapNameLookup":{"Dragon Gate":0},"Locations":[]}

@@ -1,1 +1,1 @@
-{"Name": "23388", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"23388","LocationCount":1,"MapNames":["Portdun Creek"],"MapTable":[{"MapId":95079611,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":140}],"MapIdLookup":{"95079611":0},"MapNameLookup":{"Portdun Creek":0},"Locations":[]}

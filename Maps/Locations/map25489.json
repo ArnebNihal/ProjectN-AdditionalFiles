@@ -1,1 +1,1 @@
-{"Name": "25489", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25489","LocationCount":1,"MapNames":["Daenia"],"MapTable":[{"MapId":104045646,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":49}],"MapIdLookup":{"104045646":0},"MapNameLookup":{"Daenia":0},"Locations":[]}

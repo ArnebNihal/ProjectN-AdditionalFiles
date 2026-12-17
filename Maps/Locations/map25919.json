@@ -1,1 +1,1 @@
-{"Name": "25919", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25919","LocationCount":1,"MapNames":["Lainlyn"],"MapTable":[{"MapId":107152122,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":109}],"MapIdLookup":{"107152122":0},"MapNameLookup":{"Lainlyn":0},"Locations":[]}

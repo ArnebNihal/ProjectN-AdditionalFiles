@@ -1,1 +1,1 @@
-{"Name": "21695", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"21695","LocationCount":1,"MapNames":["Crestshade"],"MapTable":[{"MapId":88840407,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":107}],"MapIdLookup":{"88840407":0},"MapNameLookup":{"Crestshade":0},"Locations":[]}

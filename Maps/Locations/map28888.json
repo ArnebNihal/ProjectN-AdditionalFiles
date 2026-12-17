@@ -1,1 +1,1 @@
-{"Name": "28888", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28888","LocationCount":1,"MapNames":["Helland"],"MapTable":[{"MapId":118631439,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":154}],"MapIdLookup":{"118631439":0},"MapNameLookup":{"Helland":0},"Locations":[]}

@@ -1,1 +1,1 @@
-{"Name": "24649", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"24649","LocationCount":1,"MapNames":["Bhoriane"],"MapTable":[{"MapId":100723931,"Latitude":0,"Longitude":0,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":59}],"MapIdLookup":{"100723931":0},"MapNameLookup":{"Bhoriane":0},"Locations":[]}
