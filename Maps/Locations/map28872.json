@@ -1,1 +1,1 @@
-{"Name": "28872", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28872","LocationCount":1,"MapNames":["Sandblown Mines"],"MapTable":[{"MapId":117550111,"Latitude":1171456,"Longitude":1445760,"LocationType":10,"DungeonType":5,"Discovered":true,"Key":0,"LocationId":284}],"MapIdLookup":{"117550111":0},"MapNameLookup":{"Sandblown Mines":0},"Locations":[]}

@@ -1,1 +1,1 @@
-{"Name": "24231", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"24231","LocationCount":1,"MapNames":["Travellers' Rest"],"MapTable":[{"MapId":100021994,"Latitude":1254528,"Longitude":1455360,"LocationType":6,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":256}],"MapIdLookup":{"100021994":0},"MapNameLookup":{"Travellers' Rest":0},"Locations":[]}

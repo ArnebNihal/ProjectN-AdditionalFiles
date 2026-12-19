@@ -1,1 +1,1 @@
-{"Name": "24230", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"24230","LocationCount":1,"MapNames":["Vanne Farm"],"MapTable":[{"MapId":99346691,"Latitude":1257728,"Longitude":1442176,"LocationType":3,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":248}],"MapIdLookup":{"99346691":0},"MapNameLookup":{"Vanne Farm":0},"Locations":[]}

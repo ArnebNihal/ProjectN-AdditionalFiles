@@ -1,1 +1,1 @@
-{"Name": "33097", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"33097","LocationCount":1,"MapNames":["Rodros' Grotto"],"MapTable":[{"MapId":135942882,"Latitude":1084288,"Longitude":1487104,"LocationType":10,"DungeonType":6,"Discovered":true,"Key":0,"LocationId":285}],"MapIdLookup":{"135942882":0},"MapNameLookup":{"Rodros' Grotto":0},"Locations":[]}

@@ -1,1 +1,1 @@
-{"Name": "27599", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"27599","LocationCount":1,"MapNames":["Dourstone Vault"],"MapTable":[{"MapId":112445130,"Latitude":1195648,"Longitude":1385728,"LocationType":7,"DungeonType":11,"Discovered":true,"Key":0,"LocationId":294}],"MapIdLookup":{"112445130":0},"MapNameLookup":{"Dourstone Vault":0},"Locations":[]}

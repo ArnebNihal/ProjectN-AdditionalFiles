@@ -1,1 +1,1 @@
-{"Name": "24652", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"24652","LocationCount":1,"MapNames":["Alcaire Mine"],"MapTable":[{"MapId":101588366,"Latitude":1247104,"Longitude":1443584,"LocationType":10,"DungeonType":5,"Discovered":true,"Key":0,"LocationId":249}],"MapIdLookup":{"101588366":0},"MapNameLookup":{"Alcaire Mine":0},"Locations":[]}

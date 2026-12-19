@@ -1,1 +1,1 @@
-{"Name": "26755", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"26755","LocationCount":1,"MapNames":["Yeorth Burrowland"],"MapTable":[{"MapId":109285212,"Latitude":1210624,"Longitude":1388032,"LocationType":12,"DungeonType":18,"Discovered":true,"Key":0,"LocationId":290}],"MapIdLookup":{"109285212":0},"MapNameLookup":{"Yeorth Burrowland":0},"Locations":[]}

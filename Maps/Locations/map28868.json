@@ -1,1 +1,1 @@
-{"Name": "28868", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28868","LocationCount":1,"MapNames":["Divad's Chagrin"],"MapTable":[{"MapId":118387094,"Latitude":1167488,"Longitude":1411840,"LocationType":10,"DungeonType":5,"Discovered":true,"Key":0,"LocationId":289}],"MapIdLookup":{"118387094":0},"MapNameLookup":{"Divad's Chagrin":0},"Locations":[]}

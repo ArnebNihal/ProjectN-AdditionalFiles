@@ -1,1 +1,1 @@
-{"Name": "31832", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"31832","LocationCount":1,"MapNames":["Bahrah's Tomb"],"MapTable":[{"MapId":130082226,"Latitude":1112064,"Longitude":1497344,"LocationType":4,"DungeonType":0,"Discovered":true,"Key":0,"LocationId":287}],"MapIdLookup":{"130082226":0},"MapNameLookup":{"Bahrah's Tomb":0},"Locations":[]}

@@ -1,1 +1,1 @@
-{"Name": "25074", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25074","LocationCount":1,"MapNames":["Steelheart Moorings"],"MapTable":[{"MapId":102533650,"Latitude":1242624,"Longitude":1444096,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":250}],"MapIdLookup":{"102533650":0},"MapNameLookup":{"Steelheart Moorings":0},"Locations":[]}

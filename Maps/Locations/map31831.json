@@ -1,1 +1,1 @@
-{"Name": "31831", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"31831","LocationCount":1,"MapNames":["Virindi's Cove"],"MapTable":[{"MapId":131081453,"Latitude":1107328,"Longitude":1488512,"LocationType":10,"DungeonType":6,"Discovered":true,"Key":0,"LocationId":288}],"MapIdLookup":{"131081453":0},"MapNameLookup":{"Virindi's Cove":0},"Locations":[]}

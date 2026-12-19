@@ -1,1 +1,1 @@
-{"Name": "25492", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25492","LocationCount":1,"MapNames":["Mesanthano's Tower"],"MapTable":[{"MapId":103721750,"Latitude":1236992,"Longitude":1411840,"LocationType":7,"DungeonType":11,"Discovered":true,"Key":0,"LocationId":293}],"MapIdLookup":{"103721750":0},"MapNameLookup":{"Mesanthano's Tower":0},"Locations":[]}

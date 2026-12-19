@@ -1,1 +1,1 @@
-{"Name": "32675", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"32675","LocationCount":1,"MapNames":["Prince Hubalajad's Tomb"],"MapTable":[{"MapId":134565468,"Latitude":1090816,"Longitude":1486336,"LocationType":4,"DungeonType":0,"Discovered":true,"Key":0,"LocationId":286}],"MapIdLookup":{"134565468":0},"MapNameLookup":{"Prince Hubalajad's Tomb":0},"Locations":[]}

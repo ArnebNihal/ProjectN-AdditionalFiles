@@ -1,1 +1,1 @@
-{"Name": "33511", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"33511","LocationCount":1,"MapNames":["The Alchemist's Shack"],"MapTable":[{"MapId":138130006,"Latitude":1073920,"Longitude":1420032,"LocationType":11,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":282}],"MapIdLookup":{"138130006":0},"MapNameLookup":{"The Alchemist's Shack":0},"Locations":[]}

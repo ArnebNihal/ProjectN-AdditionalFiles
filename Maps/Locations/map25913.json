@@ -1,1 +1,1 @@
-{"Name": "25913", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"25913","LocationCount":1,"MapNames":["Mine of Khuras"],"MapTable":[{"MapId":107016651,"Latitude":1221376,"Longitude":1402240,"LocationType":10,"DungeonType":5,"Discovered":true,"Key":0,"LocationId":291}],"MapIdLookup":{"107016651":0},"MapNameLookup":{"Mine of Khuras":0},"Locations":[]}

@@ -1,1 +1,1 @@
-{"Name": "23803", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"23803","LocationCount":1,"MapNames":["Shrine of Lamae Bal"],"MapTable":[{"MapId":98374082,"Latitude":1262336,"Longitude":1401088,"LocationType":7,"DungeonType":8,"Discovered":true,"Key":0,"LocationId":231}],"MapIdLookup":{"98374082":0},"MapNameLookup":{"Shrine of Lamae Bal":0},"Locations":[]}

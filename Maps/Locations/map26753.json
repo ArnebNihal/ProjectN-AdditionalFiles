@@ -1,1 +1,1 @@
-{"Name": "26753", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"26753","LocationCount":1,"MapNames":["Valewatch Tower"],"MapTable":[{"MapId":110176361,"Latitude":1206400,"Longitude":1373312,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":277}],"MapIdLookup":{"110176361":0},"MapNameLookup":{"Valewatch Tower":0},"Locations":[]}

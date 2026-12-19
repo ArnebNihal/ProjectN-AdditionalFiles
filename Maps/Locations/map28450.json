@@ -1,1 +1,1 @@
-{"Name": "28450", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"28450","LocationCount":1,"MapNames":["Tears of the Dishonored"],"MapTable":[{"MapId":117117995,"Latitude":1173504,"Longitude":1447296,"LocationType":12,"DungeonType":18,"Discovered":true,"Key":0,"LocationId":283}],"MapIdLookup":{"117117995":0},"MapNameLookup":{"Tears of the Dishonored":0},"Locations":[]}

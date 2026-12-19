@@ -1,1 +1,1 @@
-{"Name": "24225", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"24225","LocationCount":1,"MapNames":["Cath Bedraud"],"MapTable":[{"MapId":99103317,"Latitude":1258880,"Longitude":1403520,"LocationType":12,"DungeonType":18,"Discovered":true,"Key":0,"LocationId":232}],"MapIdLookup":{"99103317":0},"MapNameLookup":{"Cath Bedraud":0},"Locations":[]}
