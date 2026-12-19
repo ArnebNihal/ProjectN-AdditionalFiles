@@ -7,10 +7,23 @@
         "Mausoleum",
         "Sepulcher",
         "Tomb",
-        "Vault"
+        "Vault",
+        "Burial Ground",
+        "Cemetery",
+        "Crypts",
+        "Graveyard",
+        "Graves",
+        "Tombs",
+        "Vaults"
     ],
     [
-        "monster name"
+        "Castle",
+        "Citadel",
+        "Fortress",
+        "Guard",
+        "Hold",
+        "Stronghold",
+        "Tower"
     ],
     [
         "Castle",
@@ -76,7 +89,9 @@
     ],
     [
         "Academy",
-        "Laboratory"
+        "Facility",
+        "Laboratory",
+        "Workshop"
     ],
     [
         "Aerie",
@@ -98,7 +113,13 @@
         "Web"
     ],
     [
-        "monster name"
+        "Castle",
+        "Citadel",
+        "Fortress",
+        "Guard",
+        "Hold",
+        "Stronghold",
+        "Tower"
     ],    
     [
         "Den",
