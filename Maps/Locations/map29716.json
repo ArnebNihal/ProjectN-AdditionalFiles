@@ -1,1 +1,1 @@
-{"Name": "29716", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"29716","LocationCount":1,"MapNames":["Pissi-Bologra"],"MapTable":[{"MapId":121142161,"Latitude":1154432,"Longitude":1443968,"LocationType":1,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":399}],"MapIdLookup":{"121142161":0},"MapNameLookup":{"Pissi-Bologra":0},"Locations":[]}

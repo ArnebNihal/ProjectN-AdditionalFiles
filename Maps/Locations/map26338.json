@@ -1,1 +1,1 @@
-{"Name": "26338", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"26338","LocationCount":1,"MapNames":["King's Rest"],"MapTable":[{"MapId":107665048,"Latitude":1218304,"Longitude":1428480,"LocationType":12,"DungeonType":18,"Discovered":true,"Key":0,"LocationId":343}],"MapIdLookup":{"107665048":0},"MapNameLookup":{"King's Rest":0},"Locations":[]}

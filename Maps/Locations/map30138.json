@@ -1,1 +1,1 @@
-{"Name": "30138", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30138","LocationCount":1,"MapNames":["M'kai Do B'urden"],"MapTable":[{"MapId":123221771,"Latitude":1144576,"Longitude":1443200,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":398}],"MapIdLookup":{"123221771":0},"MapNameLookup":{"M'kai Do B'urden":0},"Locations":[]}

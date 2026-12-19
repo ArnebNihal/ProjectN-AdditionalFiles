@@ -1,1 +1,1 @@
-{"Name": "29709", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"29709","LocationCount":2,"MapNames":["Tsetomo","Penzar"],"MapTable":[{"MapId":121249750,"Latitude":1153920,"Longitude":1387264,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":334},{"MapId":121033674,"Latitude":1154944,"Longitude":1385728,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":335}],"MapIdLookup":{"121249750":0,"121033674":1},"MapNameLookup":{"Tsetomo":0,"Penzar":1},"Locations":[]}

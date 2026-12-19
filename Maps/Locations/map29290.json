@@ -1,1 +1,1 @@
-{"Name": "29290", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"29290","LocationCount":1,"MapNames":["V'ust-i"],"MapTable":[{"MapId":120682759,"Latitude":1156608,"Longitude":1409920,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":386}],"MapIdLookup":{"120682759":0},"MapNameLookup":{"V'ust-i":0},"Locations":[]}

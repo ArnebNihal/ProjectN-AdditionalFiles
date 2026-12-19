@@ -1,1 +1,1 @@
-{"Name": "30551", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30551","LocationCount":1,"MapNames":["C'orhtum Docks"],"MapTable":[{"MapId":125003747,"Latitude":1136128,"Longitude":1372544,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":338}],"MapIdLookup":{"125003747":0},"MapNameLookup":{"C'orhtum Docks":0},"Locations":[]}

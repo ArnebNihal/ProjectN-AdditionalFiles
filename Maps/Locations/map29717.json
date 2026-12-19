@@ -1,1 +1,1 @@
-{"Name": "29717", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"29717","LocationCount":1,"MapNames":["Mourponijocconu"],"MapTable":[{"MapId":121088231,"Latitude":1154688,"Longitude":1454976,"LocationType":1,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":400}],"MapIdLookup":{"121088231":0},"MapNameLookup":{"Mourponijocconu":0},"Locations":[]}

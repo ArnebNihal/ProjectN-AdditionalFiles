@@ -1,1 +1,1 @@
-{"Name": "30131", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"30131","LocationCount":1,"MapNames":["Kach'kern"],"MapTable":[{"MapId":124220608,"Latitude":1139840,"Longitude":1384448,"LocationType":1,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":340}],"MapIdLookup":{"124220608":0},"MapNameLookup":{"Kach'kern":0},"Locations":[]}

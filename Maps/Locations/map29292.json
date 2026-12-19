@@ -1,1 +1,1 @@
-{"Name": "29292", "LocationCount": 0, "MapNames": [], "MapTable": [], "MapIdLookup": {}, "MapNameLookup": {}, "Locations": []}
+{"Name":"29292","LocationCount":1,"MapNames":["Asakala"],"MapTable":[{"MapId":120899000,"Latitude":1155584,"Longitude":1432576,"LocationType":0,"DungeonType":255,"Discovered":true,"Key":0,"LocationId":217}],"MapIdLookup":{"120899000":0},"MapNameLookup":{"Asakala":0},"Locations":[]}
